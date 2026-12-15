@@ -1,0 +1,32 @@
+# Python & virtual environments
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Public benchmark dataset (read-only external data)
+AI4E-2026-public-png2svg/
+
+# Large model weights
+experiments/models/**/*.onnx
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Heavy runtime / benchmark artifacts (keep lightweight report.md & results.json)
+experiments/results/*/work/
+experiments/results/*/svgs/
+experiments/workspaces/
+experiments/traces/
+
+# Local secrets & editor / OS files
+.env
+.env.*
+*.log
+*.swp
+.DS_Store

@@ -1,0 +1,4 @@
+{"task": "004", "repeats": [{"votes": {"reception": "B"}, "same": true, "ok": true}, {"votes": {"reception": "B"}, "same": true, "ok": true}]}
+{"task": "005", "repeats": [{"votes": {"bath_partition": "B", "bedside": "B"}, "same": true, "ok": true}, {"votes": {"bath_partition": "B", "bedside": "B"}, "same": true, "ok": true}]}
+{"task": "009", "repeats": [{"votes": {"shaft_end": "B"}, "same": true, "ok": true}, {"votes": {"shaft_end": "B"}, "same": true, "ok": true}]}
+{"task": "010", "repeats": [{"votes": {"curved_void": "B", "joist": "B"}, "same": false, "ok": true}, {"votes": {"curved_void": "B", "joist": "B", "steel_panel": "B"}, "same": true, "ok": true}]}
