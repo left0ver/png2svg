@@ -259,7 +259,7 @@ CLASS_GUIDE_COMPACT = """Valid 30 competition component classes (+ 'annotation' 
 @dataclasses.dataclass
 class VLMConfig:
     base_url: str
-    api_key: str
+    api_key: str = dataclasses.field(repr=False)
     model: str
     timeout_sec: float = 35.0
     max_workers: int = 10
@@ -397,6 +397,13 @@ class VLMClient:
             )
         self.config = config
         self._session = requests.Session()
+        self._terra = (
+            config.base_url == "https://api.sandbase.ai/v1"
+            and config.model == "openai/gpt-6.1-terra"
+        )
+        if self._terra:
+            self._session.trust_env = False
+            self._session.max_redirects = 0
         adapter = requests.adapters.HTTPAdapter(pool_connections=12, pool_maxsize=12)
         self._session.mount("https://", adapter)
         self._session.mount("http://", adapter)
@@ -439,7 +446,9 @@ class VLMClient:
             }
             if use_json_mode:
                 payload["response_format"] = {"type": "json_object"}
-            if self.config.thinking_mode == "off":
+            if self._terra:
+                payload["reasoning_effort"] = "low"
+            elif self.config.thinking_mode == "off":
                 payload["thinking"] = {"type": "disabled"}
 
             try:
@@ -451,6 +460,7 @@ class VLMClient:
                     },
                     json=payload,
                     timeout=self.config.timeout_sec,
+                    allow_redirects=not self._terra,
                 )
             except requests.RequestException as e:
                 last_err = f"network_error: {type(e).__name__}"
@@ -474,7 +484,7 @@ class VLMClient:
                 break
 
             if resp.status_code != 200:
-                last_err = f"http_{resp.status_code}: {resp.text[:220]}"
+                last_err = f"http_{resp.status_code}"
                 break
 
             try:
@@ -484,6 +494,9 @@ class VLMClient:
                 retries += 1
                 continue
 
+            if self._terra and data.get("model") != self.config.model:
+                last_err = "model_mismatch"
+                break
             usage = data.get("usage") or {}
             pt = int(usage.get("prompt_tokens") or 0)
             ct = int(usage.get("completion_tokens") or 0)
@@ -510,12 +523,14 @@ class VLMClient:
                 return parsed, {
                     "task": task_name,
                     "ok": True,
+                    "response_model": data.get("model"),
                     "latency_sec": dt,
                     "prompt_tokens": total_prompt,
                     "completion_tokens": total_comp,
                     "reasoning_tokens": total_reason,
                     "cached_tokens": total_cached,
-                    "cost_usd": round(cost, 6),
+                    # The default tariff is for a different provider model.
+                    "cost_usd": None if self._terra else round(cost, 6),
                     "retries": retries,
                     "error": None,
                 }
@@ -551,7 +566,7 @@ class VLMClient:
             "completion_tokens": total_comp,
             "reasoning_tokens": total_reason,
             "cached_tokens": total_cached,
-            "cost_usd": round(cost, 6),
+            "cost_usd": None if self._terra else round(cost, 6),
             "retries": retries,
             "error": last_err,
         }
@@ -2350,10 +2365,11 @@ def run_vlm_audit(
     ocr_review_path: Path | None = None,
     ocr_review_items: list[dict[str, Any]] | None = None,
     config: VLMConfig | None = None,
+    client: VLMClient | None = None,
 ) -> dict[str, Any]:
     """Run Pass 1 Fixed-Budget Parallel VLM Audit (Gatekeeper + Contact Sheets + Targeted Hunt + OCR)."""
     t0 = time.time()
-    cfg = config or resolve_vlm_config()
+    cfg = client.config if client is not None else config or resolve_vlm_config()
     work_dir.mkdir(parents=True, exist_ok=True)
 
     packet = audit_packet or build_fallback_audit_packet(prims, clusters, texts, geo_meta)
@@ -2407,7 +2423,7 @@ def run_vlm_audit(
     ocr_keywords = packet.get("ocr_keywords") or []
 
     # 2. Fire ALL Pass 1 VLM calls concurrently (Gatekeeper + Sheets + Targeted Hunts + OCR)!
-    client = VLMClient(cfg)
+    client = client if client is not None else VLMClient(cfg)
     calls_telemetry: list[dict[str, Any]] = []
     gate_res: dict[str, Any] | None = None
     sheet_results: list[tuple[dict[str, Any], dict[str, Any] | None]] = []
@@ -2522,7 +2538,8 @@ def run_vlm_audit(
     n_ok = sum(1 for c in calls_telemetry if c["ok"])
     tot_in = sum(c["prompt_tokens"] for c in calls_telemetry)
     tot_out = sum(c["completion_tokens"] for c in calls_telemetry)
-    tot_cost = round(sum(c["cost_usd"] for c in calls_telemetry), 6)
+    costs = [c["cost_usd"] for c in calls_telemetry]
+    tot_cost = None if None in costs else round(sum(costs), 6)
     tot_retries = sum(int(c.get("retries", 0)) for c in calls_telemetry)
     tot_errors = sum(1 for c in calls_telemetry if not c["ok"])
     telemetry = {
@@ -2609,9 +2626,10 @@ def run_vlm_pass2_check(
     verify_res: dict[str, Any],
     audit_packet: dict[str, Any],
     config: VLMConfig | None = None,
+    client: VLMClient | None = None,
 ) -> dict[str, Any]:
     """Optional 1-shot post-compile VLM sanity check on verify_semantics.png."""
-    cfg = config or resolve_vlm_config()
+    cfg = client.config if client is not None else config or resolve_vlm_config()
     sem_img = Path(verify_res["semantic_map_image"]) if verify_res.get("semantic_map_image") else (work_dir / "verify_semantics.png")
     orig_img = work_dir / "vlm_orig_overview.png"
     if not sem_img.is_file():
@@ -2643,7 +2661,7 @@ def run_vlm_pass2_check(
             ensure_ascii=False,
         )
     )
-    client = VLMClient(cfg)
+    client = client if client is not None else VLMClient(cfg)
     imgs = [p for p in (orig_img, sem_img) if p.is_file()]
     res, tel = client.call_json(
         task_name="pass2_qa",

@@ -13,9 +13,7 @@ CLI Usage:
   python pipeline_v4.py <image.png> <out.svg> [--no-vlm | --vlm] [--work-dir <dir>]
       [--ocr-ver auto|v4|v3] [--vec-ver auto|v4|v3] [--sem-ver auto|v4|v3]
       [--pass2 auto|always|never] [--max-sheets 4] [--thinking auto|off]
-      [--vlm-model <model>] [--summary-json <path>]
-
-  (JSON args on stdin, single JSON result line on stdout)
+      [--vlm-model <model>] [--summary-json <path>] [--fit-lifts] [--lift-roles]
 """
 
 from __future__ import annotations
@@ -29,6 +27,7 @@ import shutil
 import sys
 import time
 import traceback
+from collections.abc import Callable
 from pathlib import Path
 from typing import Any
 
@@ -48,6 +47,7 @@ from svg_compiler_v4 import (  # noqa: E402
     verify_svg_v4,
 )
 from vlm_reviewer import (  # noqa: E402
+    VLMClient,
     build_fallback_audit_packet,
     resolve_vlm_config,
     run_vlm_audit,
@@ -239,6 +239,7 @@ def _run_stage3_semantics(
     ocr_texts: list[dict[str, Any]],
     tmask: np.ndarray,
     sem_ver: str = "auto",
+    drawing_type: str = "auto",
 ) -> tuple[list[dict[str, Any]], dict[str, Any], dict[str, Any], str]:
     """Run Stage 3 offline semantic prediction (semantic_v4 preferred, clean fallback to v3)."""
     H, W = img_bgr.shape[:2]
@@ -257,7 +258,7 @@ def _run_stage3_semantics(
             prims=prims,
             img_bgr=img_bgr,
             ocr_texts=ocr_texts,
-            drawing_type="auto",
+            drawing_type=drawing_type,
             tmask=tmask,
         )
         auto_labels: dict[Any, str] = res.get("auto_labels") or {}
@@ -322,7 +323,8 @@ def _add_call(summary, call):
     summary["retries"] += int(call.get("retries", 0))
     summary["errors"] += int(not call.get("ok"))
     summary["json_success_rate"] = round(1 - summary["errors"] / summary["num_calls"], 3)
-    summary["total_cost_usd"] = round(summary["total_cost_usd"] + call.get("cost_usd", 0), 6)
+    costs = (summary["total_cost_usd"], call.get("cost_usd", 0))
+    summary["total_cost_usd"] = None if None in costs else round(sum(costs), 6)
     summary["cost_usd"] = summary["total_cost_usd"]
     summary["wall_sec"] = round(summary["wall_sec"] + call.get("latency_sec", 0), 2)
 
@@ -343,6 +345,11 @@ def run_pipeline_v4(
     vlm_base_url: str | None = None,
     render_verify_images: bool = True,
     use_blocks: bool = True,
+    route_selector: Callable | None = None,
+    fit_lifts: bool = False,
+    lift_roles: bool = False,
+    vlm_client: VLMClient | None = None,
+    lift_role_selector: Callable | None = None,
 ) -> dict[str, Any]:
     """Run the complete end-to-end PNG2SVG v4 pipeline on one drawing."""
     t_total = time.time()
@@ -372,9 +379,26 @@ def run_pipeline_v4(
     prims, prim_counts, vec_mod = _run_stage2_vectorize(gray, tmask, vec_ver=vec_ver)
     timings["vec_sec"] = round(time.time() - t0, 2)
 
+    # Discover candidates before semantics can merge or remove a diagonal.
+    fit_lifts = fit_lifts or lift_roles or lift_role_selector is not None
+    if fit_lifts:
+        from agent_lift import frames
+        t0 = time.time()
+        lift_frames = frames(gray, prims)
+        timings["lift_search_sec"] = round(time.time() - t0, 2)
+
+    # Optional planning boundary. No labels, deletions or local fits exist yet.
+    route = "auto"
+    if route_selector is not None:
+        t0 = time.time()
+        route = route_selector(gray, texts, prims, tmask)
+        timings["route_sec"] = round(time.time() - t0, 2)
+
     # --- Stage 3: Offline Semantics ---
     t0 = time.time()
-    clusters, geo_meta, audit_packet, sem_mod = _run_stage3_semantics(prims, img_bgr, texts, tmask, sem_ver=sem_ver)
+    clusters, geo_meta, audit_packet, sem_mod = _run_stage3_semantics(
+        prims, img_bgr, texts, tmask, sem_ver=sem_ver, drawing_type=route,
+    )
     timings["sem_sec"] = round(time.time() - t0, 2)
 
     # Persist offline state + initial semantic preview + draft.svg
@@ -407,7 +431,7 @@ def run_pipeline_v4(
         )
         t0 = time.time()
         try:
-            vlm_cfg = resolve_vlm_config(
+            vlm_cfg = vlm_client.config if vlm_client is not None else resolve_vlm_config(
                 model_override=vlm_model,
                 base_url_override=vlm_base_url,
                 max_sheets=max_sheets,
@@ -437,6 +461,7 @@ def run_pipeline_v4(
                 ocr_review_path=wdir / "ocr_review.png",
                 ocr_review_items=rev_items,
                 config=vlm_cfg,
+                client=vlm_client,
             )
             vlm_telemetry = audit_res.get("telemetry")
             edits = audit_res.get("edits") or {}
@@ -476,8 +501,9 @@ def run_pipeline_v4(
         t0 = time.time()
         try:
             from cad_review import reconstruct
-            from vlm_reviewer import VLMClient
-            client = VLMClient(vlm_cfg) if vlm_cfg and vlm_telemetry and not vlm_error else None
+            client = None
+            if vlm_cfg and vlm_telemetry and not vlm_error:
+                client = vlm_client if vlm_client is not None else VLMClient(vlm_cfg)
             block_stats, block_tel = reconstruct(gray, prims, geo_meta, texts, wdir, client, tmask=tmask)
             if block_tel and vlm_telemetry:
                 _add_call(vlm_telemetry, block_tel)
@@ -534,6 +560,7 @@ def run_pipeline_v4(
                 verify_res=verify_res,
                 audit_packet=audit_packet,
                 config=vlm_cfg,
+                client=vlm_client,
             )
             p2_edits = p2.get("edits") or {}
             if p2_edits.get("drop_classes") or p2_edits.get("reclassify_classes"):
@@ -564,6 +591,41 @@ def run_pipeline_v4(
         except Exception as e:
             pass2_info = {"applied": False, "error": f"{type(e).__name__}: {e}"}
         timings["vlm_pass2_sec"] = round(time.time() - t0, 2)
+
+    lift_stats = None
+    if fit_lifts:
+        from agent_lift import assemblies, confirmed
+        from cad_blocks import apply
+
+        t0 = time.time()
+        props = confirmed(prims, assemblies(gray, prims, lift_frames))
+        if lift_role_selector is not None:
+            props = lift_role_selector(gray, prims, props)
+        elif lift_roles:
+            from agent_ownership import refine_lifts
+            props = refine_lifts(gray.shape, prims, props)
+        lift_stats = {"frames": len(lift_frames), "applied": {}, "rollback": False}
+        if props:
+            previous = prims[:]
+            prims[:] = [dict(p) for p in previous]
+            changed = apply(prims, props)
+            try:
+                counts, candidate = compile_current()
+                if (changed.get("conflicts") or not candidate["strict_valid"] or
+                        candidate["rendered_geo_4px"]["f1"] + 0.05 < verify_res["rendered_geo_4px"]["f1"]):
+                    raise ValueError("Lift candidate failed verification")
+            except (ValueError, TypeError, ArithmeticError, cv2.error) as exc:
+                prims[:] = previous
+                lift_stats.update(rollback=True, reason=str(exc))
+                elem_counts, verify_res = compile_current()
+            else:
+                elem_counts, verify_res = counts, candidate
+                lift_stats["applied"] = changed
+                (wdir / "primitives.json").write_text(
+                    json.dumps({"width": W, "height": H, "geo_meta": geo_meta, "primitives": prims}, ensure_ascii=False),
+                    encoding="utf-8",
+                )
+        timings["lift_fit_sec"] = round(time.time() - t0, 2)
 
     timings["total_sec"] = round(time.time() - t_total, 2)
 
@@ -609,6 +671,8 @@ def run_pipeline_v4(
         "remaining_unlabeled_clusters": remaining_unlabeled[:20],
     }
 
+    if lift_stats is not None:
+        summary["lift_stats"] = lift_stats
     (wdir / "pipeline_v4_summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
     return summary
 
@@ -631,6 +695,8 @@ def main() -> None:
     ap.add_argument("--vlm-model", type=str, default=None, help="Override VLM model ID")
     ap.add_argument("--vlm-base-url", type=str, default=None, help="Override OpenAI-compatible base URL")
     ap.add_argument("--no-blocks", action="store_true", help="Disable v6 reconstruction for ablation")
+    ap.add_argument("--fit-lifts", action="store_true", help="Fit corroborated lift parts and verify the result")
+    ap.add_argument("--lift-roles", action="store_true", help="Also reassign nearby misclassified strokes by geometry (implies --fit-lifts)")
     ap.add_argument("--no-verify-images", action="store_true", help="Skip saving verify_semantics/hotspots PNGs (faster batch offline)")
     ap.add_argument("--summary-json", type=Path, default=None, help="Optional path to write full summary JSON")
     args = ap.parse_args()
@@ -650,6 +716,8 @@ def main() -> None:
         vlm_base_url=args.vlm_base_url,
         render_verify_images=not args.no_verify_images,
         use_blocks=not args.no_blocks,
+        fit_lifts=args.fit_lifts,
+        lift_roles=args.lift_roles,
     )
 
     if args.summary_json is not None:

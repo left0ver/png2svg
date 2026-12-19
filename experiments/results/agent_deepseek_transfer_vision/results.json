@@ -1,0 +1,315 @@
+{
+  "perfect_ocr": false,
+  "model": "deepseek/deepseek-v4.1-flash",
+  "summary": {
+    "all": {
+      "tp": 9,
+      "fp": 9,
+      "fn": 0,
+      "tn": 3,
+      "exact": 12
+    },
+    "model": {
+      "tp": 8,
+      "fp": 4,
+      "fn": 1,
+      "tn": 8,
+      "exact": 16
+    }
+  },
+  "cases": [
+    {
+      "case": "case00",
+      "kind": "parking",
+      "degrees": 30,
+      "title": "小客车泊位编号及行车路线",
+      "positive": true,
+      "all": [
+        "parking"
+      ],
+      "model": [
+        "parking"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case01",
+      "kind": "parking",
+      "degrees": 30,
+      "title": "档案库密集架分区示意",
+      "positive": false,
+      "all": [
+        "parking"
+      ],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    },
+    {
+      "case": "case02",
+      "kind": "parking",
+      "degrees": 45,
+      "title": "小客车泊位编号及行车路线",
+      "positive": true,
+      "all": [
+        "parking"
+      ],
+      "model": [
+        "parking"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case03",
+      "kind": "parking",
+      "degrees": 45,
+      "title": "档案库密集架分区示意",
+      "positive": false,
+      "all": [
+        "parking"
+      ],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    },
+    {
+      "case": "case04",
+      "kind": "parking",
+      "degrees": 75,
+      "title": "小客车泊位编号及行车路线",
+      "positive": true,
+      "all": [
+        "parking"
+      ],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    },
+    {
+      "case": "case05",
+      "kind": "parking",
+      "degrees": 75,
+      "title": "档案库密集架分区示意",
+      "positive": false,
+      "all": [
+        "parking"
+      ],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    },
+    {
+      "case": "case06",
+      "kind": "seating",
+      "degrees": 30,
+      "title": "婚礼主宴区宾客席位安排",
+      "positive": true,
+      "all": [
+        "seating"
+      ],
+      "model": [
+        "seating"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case07",
+      "kind": "seating",
+      "degrees": 30,
+      "title": "轴流通风机转子安装示意",
+      "positive": false,
+      "all": [
+        "seating"
+      ],
+      "model": [
+        "seating"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case08",
+      "kind": "seating",
+      "degrees": 45,
+      "title": "婚礼主宴区宾客席位安排",
+      "positive": true,
+      "all": [
+        "seating"
+      ],
+      "model": [
+        "seating"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case09",
+      "kind": "seating",
+      "degrees": 45,
+      "title": "轴流通风机转子安装示意",
+      "positive": false,
+      "all": [
+        "seating"
+      ],
+      "model": [
+        "seating"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case10",
+      "kind": "seating",
+      "degrees": 75,
+      "title": "婚礼主宴区宾客席位安排",
+      "positive": true,
+      "all": [
+        "seating"
+      ],
+      "model": [
+        "seating"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case11",
+      "kind": "seating",
+      "degrees": 75,
+      "title": "轴流通风机转子安装示意",
+      "positive": false,
+      "all": [
+        "seating"
+      ],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    },
+    {
+      "case": "case12",
+      "kind": "cross_marks",
+      "degrees": 30,
+      "title": "报告厅天花筒灯点位",
+      "positive": true,
+      "all": [
+        "cross_marks"
+      ],
+      "model": [
+        "cross_marks"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case13",
+      "kind": "cross_marks",
+      "degrees": 30,
+      "title": "淋浴间地面找坡及排水口定位",
+      "positive": false,
+      "all": [
+        "cross_marks"
+      ],
+      "model": [
+        "cross_marks"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case14",
+      "kind": "cross_marks",
+      "degrees": 45,
+      "title": "报告厅天花筒灯点位",
+      "positive": true,
+      "all": [
+        "cross_marks"
+      ],
+      "model": [
+        "cross_marks"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case15",
+      "kind": "cross_marks",
+      "degrees": 45,
+      "title": "淋浴间地面找坡及排水口定位",
+      "positive": false,
+      "all": [
+        "cross_marks"
+      ],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    },
+    {
+      "case": "case16",
+      "kind": "cross_marks",
+      "degrees": 75,
+      "title": "报告厅天花筒灯点位",
+      "positive": true,
+      "all": [
+        "cross_marks"
+      ],
+      "model": [
+        "cross_marks"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case17",
+      "kind": "cross_marks",
+      "degrees": 75,
+      "title": "淋浴间地面找坡及排水口定位",
+      "positive": false,
+      "all": [
+        "cross_marks"
+      ],
+      "model": [
+        "cross_marks"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case18",
+      "kind": "parking",
+      "degrees": 30,
+      "title": "客梯及消防梯井道详图",
+      "positive": false,
+      "all": [],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    },
+    {
+      "case": "case19",
+      "kind": "parking",
+      "degrees": 45,
+      "title": "客梯及消防梯井道详图",
+      "positive": false,
+      "all": [],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    },
+    {
+      "case": "case20",
+      "kind": "parking",
+      "degrees": 75,
+      "title": "客梯及消防梯井道详图",
+      "positive": false,
+      "all": [],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    }
+  ],
+  "transfer": true,
+  "purpose": false
+}

@@ -53,6 +53,16 @@ SEG_ONNX = MODELS_DIR / "floorcad-yolov8n-seg" / "floorcad-yolov8n-seg.onnx"
 
 _ORT_CACHE: dict[str, Any] = {}
 
+# Distinguish the dispatch family from the specific solver. Downstream modules
+# use both (e.g. the structural arc filter and the steel-only reconstructor).
+SEMANTIC_ROUTES = {
+    "architectural": "architectural",
+    "structural_foundation": "structural",
+    "structural_beam_rebar": "structural",
+    "structural_steel": "structural",
+    "structural_hybrid": "structural",
+}
+
 # Empirically verified de-shifted Voxel51/FloorPlanCAD -> Competition 30-class mapping.
 # Format: yolo_cls_id -> (comp_class, auto_conf, hint_conf, auto_enabled, max_box_side, min_prims)
 SEG_CLASS_MAP: dict[int, tuple[str, float, float, bool, float, int]] = {
@@ -948,7 +958,9 @@ def classify_drawing_type(
     env: tuple[float, float, float, float],
 ) -> tuple[str, str, dict[str, int]]:
     """Classify drawing into (drawing_type, drawing_subtype, keyword_counts) cleanly from first principles."""
-    joined = " ".join(t.get("text", "") for t in ocr_texts)
+    # Whitespace is legal inside a bar specification. A space between OCR
+    # items used to fabricate bar codes out of unrelated callouts.
+    joined = "|".join(t.get("text", "") for t in ocr_texts)
     kw: dict[str, int] = {}
 
     kw["arch_rooms"] = len(
@@ -959,7 +971,7 @@ def classify_drawing_type(
     )
     kw["beam_codes"] = len(
         re.findall(
-            r"(?:W?KL|LL|JL|ZL|XL|L\d+\(|[A-Z]*G[XK]?L)\d*|LH\s*[:：]|UH\s*[:：]|LD\s*[:：]|层高\s*[:：]",
+            r"(?:W?KL|LL|JL|ZL|XL|L\d+\(|[A-Z]*G[XK]?L)(?![A-Z])\d*|LH\s*[:：]|UH\s*[:：]|LD\s*[:：]|层高\s*[:：]",
             joined,
         )
     )
@@ -979,7 +991,7 @@ def classify_drawing_type(
     )
     kw["steel_codes"] = len(
         re.findall(
-            r"(?:^|[^A-Z])[A-Z]{0,3}G[XK]?L\d|HN\d|HW\d|HM\d|钢梁|钢结构|钢柱|钢次梁|型钢|钢楼梯|牛腿",
+            r"(?:^|[^A-Z])[A-Z]{0,3}G[XK]?L\d|(?<![A-Z])H[NWM]\d{3}|钢梁|钢结构|钢柱|钢次梁|型钢|钢楼梯|牛腿",
             joined,
         )
     )
@@ -4719,6 +4731,35 @@ def _predict_structural_frame(
     return auto_labels, auto_confs, w_beam
 
 
+def include_detached_wings(prims, env, width, height):
+    """Clipping to a single grid may hide entire wings on a multi-axis sheet.
+
+    Use distributed curved objects as evidence of plan content outside the
+    envelope. Ignore text-sized fragments and isolated compass/leader symbols.
+    Only extend the affected sides. Axis lines and bubbles stay protected.
+    """
+    left, top, right, bottom = env
+    if right - left >= width * 0.75 and bottom - top >= height * 0.75:
+        return env
+    boxes = [
+        p["bbox"] for p in prims
+        if p["type"] == "arc" and 15 <= p["r"] <= 240 and not p.get("deleted")
+        and (p["bbox"][2] < left or p["bbox"][3] < top
+             or p["bbox"][0] > right or p["bbox"][1] > bottom)
+    ]
+    if len(boxes) < 12:
+        return env
+    centers = {((x + r) // 160, (y + b) // 160) for x, y, r, b in boxes}
+    if len(centers) < 4:
+        return env
+    return (
+        min(left, max(0., min(b[0] for b in boxes) - 80.)),
+        min(top, max(0., min(b[1] for b in boxes) - 80.)),
+        max(right, min(float(width), max(b[2] for b in boxes) + 80.)),
+        max(bottom, min(float(height), max(b[3] for b in boxes) + 80.)),
+    )
+
+
 def predict_semantics_v4(
     prims: list[dict[str, Any]],
     img_bgr: np.ndarray,
@@ -4732,6 +4773,7 @@ def predict_semantics_v4(
 
     theta0, theta1 = estimate_dominant_axes(prims)
     axis_bubble_ids, grid_line_ids, grid_us, grid_vs, env = _detect_axis_bubbles_and_grid(prims, W, H, theta0, gray=gray)
+    env = include_detached_wings(prims, env, W, H)
 
     assigned: dict[int, str] = {}
     auto_labels: dict[int, str] = {}
@@ -4799,12 +4841,13 @@ def predict_semantics_v4(
 
     single_doors, double_doors, door_units = _find_door_pairs(prims, set(assigned.keys()))
 
-    if drawing_type == "auto":
-        dtype, subtype, kw_counts = classify_drawing_type(prims, ocr_texts, len(door_units), theta0, env)
-    else:
-        dtype = drawing_type
-        subtype = drawing_type
-        kw_counts = {}
+    dtype, subtype, kw_counts = classify_drawing_type(prims, ocr_texts, len(door_units), theta0, env)
+    automatic_subtype = subtype
+    if drawing_type != "auto":
+        # Keep the measured keyword counts even on explicit routes: the steel
+        # solver needs them independently of the classifier's final decision.
+        subtype = "structural_beam_rebar" if drawing_type == "structural" else drawing_type
+        dtype = SEMANTIC_ROUTES[subtype]
 
     all_dets: list[dict[str, Any]] = []
     seg_dets: list[dict[str, Any]] = []
@@ -5010,6 +5053,8 @@ def predict_semantics_v4(
         "auto_labeled_counts": {k: len(v) for k, v in sorted(by_auto_sem.items())},
         "keyword_counts": kw_counts,
     }
+    if drawing_type != "auto":
+        geo_meta["automatic_subtype"] = automatic_subtype
 
     audit_packet = {
         "drawing_type": dtype,

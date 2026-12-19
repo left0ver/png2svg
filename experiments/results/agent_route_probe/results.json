@@ -1,0 +1,751 @@
+{
+  "means": {
+    "control": 86.066,
+    "no_ocr": 77.662,
+    "image": 83.686
+  },
+  "tasks": {
+    "001": {
+      "routes": {
+        "control": "architectural",
+        "no_ocr": "architectural",
+        "image": "architectural"
+      },
+      "scores": {
+        "control": {
+          "total": 90.36,
+          "prim": 88.44,
+          "sem": 83.66,
+          "rend": 99.96,
+          "text": 98.89,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.9712,
+            "single_leaf_door": 0.8019,
+            "double_leaf_door": 0.9262,
+            "stairs": 0.7387,
+            "glass": 0.7028,
+            "wall": 0.7155,
+            "concrete_column": 1.0
+          }
+        },
+        "no_ocr": {
+          "total": 90.36,
+          "prim": 88.44,
+          "sem": 83.66,
+          "rend": 99.96,
+          "text": 98.89,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.9712,
+            "single_leaf_door": 0.8019,
+            "double_leaf_door": 0.9262,
+            "stairs": 0.7387,
+            "glass": 0.7028,
+            "wall": 0.7155,
+            "concrete_column": 1.0
+          }
+        },
+        "image": {
+          "total": 90.36,
+          "prim": 88.44,
+          "sem": 83.66,
+          "rend": 99.96,
+          "text": 98.89,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.9712,
+            "single_leaf_door": 0.8019,
+            "double_leaf_door": 0.9262,
+            "stairs": 0.7387,
+            "glass": 0.7028,
+            "wall": 0.7155,
+            "concrete_column": 1.0
+          }
+        }
+      }
+    },
+    "002": {
+      "routes": {
+        "control": "architectural",
+        "no_ocr": "architectural",
+        "image": "architectural"
+      },
+      "scores": {
+        "control": {
+          "total": 82.07,
+          "prim": 77.8,
+          "sem": 71.02,
+          "rend": 99.78,
+          "text": 96.87,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.8704,
+            "single_leaf_door": 0.939,
+            "double_leaf_door": 0.9574,
+            "elevator": 0.5299,
+            "stairs": 0.6107,
+            "opening": 0.7192,
+            "glass": 0.4918,
+            "wall": 0.563
+          }
+        },
+        "no_ocr": {
+          "total": 82.07,
+          "prim": 77.8,
+          "sem": 71.02,
+          "rend": 99.78,
+          "text": 96.87,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.8704,
+            "single_leaf_door": 0.939,
+            "double_leaf_door": 0.9574,
+            "elevator": 0.5299,
+            "stairs": 0.6107,
+            "opening": 0.7192,
+            "glass": 0.4918,
+            "wall": 0.563
+          }
+        },
+        "image": {
+          "total": 82.07,
+          "prim": 77.8,
+          "sem": 71.02,
+          "rend": 99.78,
+          "text": 96.87,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.8704,
+            "single_leaf_door": 0.939,
+            "double_leaf_door": 0.9574,
+            "elevator": 0.5299,
+            "stairs": 0.6107,
+            "opening": 0.7192,
+            "glass": 0.4918,
+            "wall": 0.563
+          }
+        }
+      }
+    },
+    "003": {
+      "routes": {
+        "control": "architectural",
+        "no_ocr": "architectural",
+        "image": "architectural"
+      },
+      "scores": {
+        "control": {
+          "total": 89.2,
+          "prim": 89.14,
+          "sem": 80.3,
+          "rend": 99.93,
+          "text": 94.62,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.9475,
+            "single_leaf_door": 0.9859,
+            "double_leaf_door": 0.7463,
+            "elevator": 0.679,
+            "stairs": 0.7915,
+            "glass": 0.7188,
+            "wall": 0.7525
+          }
+        },
+        "no_ocr": {
+          "total": 89.2,
+          "prim": 89.14,
+          "sem": 80.3,
+          "rend": 99.93,
+          "text": 94.62,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.9475,
+            "single_leaf_door": 0.9859,
+            "double_leaf_door": 0.7463,
+            "elevator": 0.679,
+            "stairs": 0.7915,
+            "glass": 0.7188,
+            "wall": 0.7525
+          }
+        },
+        "image": {
+          "total": 89.2,
+          "prim": 89.14,
+          "sem": 80.3,
+          "rend": 99.93,
+          "text": 94.62,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.9475,
+            "single_leaf_door": 0.9859,
+            "double_leaf_door": 0.7463,
+            "elevator": 0.679,
+            "stairs": 0.7915,
+            "glass": 0.7188,
+            "wall": 0.7525
+          }
+        }
+      }
+    },
+    "004": {
+      "routes": {
+        "control": "architectural",
+        "no_ocr": "architectural",
+        "image": "architectural"
+      },
+      "scores": {
+        "control": {
+          "total": 83.3,
+          "prim": 80.01,
+          "sem": 71.97,
+          "rend": 99.86,
+          "text": 97.28,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.8589,
+            "single_leaf_door": 0.8641,
+            "double_leaf_door": 0.8099,
+            "elevator": 0.7538,
+            "stairs": 0.6263,
+            "sink": 0.9326,
+            "urinal": 0.4129,
+            "squat_toilet": 0.8133,
+            "other_plumbing_fixture": 0.5312,
+            "table": 0.7399,
+            "sofa": 0.5941,
+            "opening": 0.7062,
+            "glass": 0.5984,
+            "wall": 0.5542,
+            "concrete_column": 1.0
+          }
+        },
+        "no_ocr": {
+          "total": 83.3,
+          "prim": 80.01,
+          "sem": 71.97,
+          "rend": 99.86,
+          "text": 97.28,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.8589,
+            "single_leaf_door": 0.8641,
+            "double_leaf_door": 0.8099,
+            "elevator": 0.7538,
+            "stairs": 0.6263,
+            "sink": 0.9326,
+            "urinal": 0.4129,
+            "squat_toilet": 0.8133,
+            "other_plumbing_fixture": 0.5312,
+            "table": 0.7399,
+            "sofa": 0.5941,
+            "opening": 0.7062,
+            "glass": 0.5984,
+            "wall": 0.5542,
+            "concrete_column": 1.0
+          }
+        },
+        "image": {
+          "total": 83.3,
+          "prim": 80.01,
+          "sem": 71.97,
+          "rend": 99.86,
+          "text": 97.28,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.8589,
+            "single_leaf_door": 0.8641,
+            "double_leaf_door": 0.8099,
+            "elevator": 0.7538,
+            "stairs": 0.6263,
+            "sink": 0.9326,
+            "urinal": 0.4129,
+            "squat_toilet": 0.8133,
+            "other_plumbing_fixture": 0.5312,
+            "table": 0.7399,
+            "sofa": 0.5941,
+            "opening": 0.7062,
+            "glass": 0.5984,
+            "wall": 0.5542,
+            "concrete_column": 1.0
+          }
+        }
+      }
+    },
+    "005": {
+      "routes": {
+        "control": "architectural",
+        "no_ocr": "architectural",
+        "image": "architectural"
+      },
+      "scores": {
+        "control": {
+          "total": 79.97,
+          "prim": 78.86,
+          "sem": 62.69,
+          "rend": 99.88,
+          "text": 96.4,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.7537,
+            "single_leaf_door": 0.7451,
+            "double_leaf_door": 0.8128,
+            "elevator": 0.508,
+            "stairs": 0.6049,
+            "sink": 0.7358,
+            "urinal": 0.6924,
+            "toilet": 0.7424,
+            "bathtub": 0.572,
+            "squat_toilet": 0.8788,
+            "other_plumbing_fixture": 0.4447,
+            "table": 0.7194,
+            "chair": 0.6238,
+            "bed": 0.4331,
+            "opening": 0.0,
+            "glass": 0.7442,
+            "wall": 0.5347,
+            "concrete_column": 0.7382
+          }
+        },
+        "no_ocr": {
+          "total": 79.97,
+          "prim": 78.86,
+          "sem": 62.69,
+          "rend": 99.88,
+          "text": 96.4,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.7537,
+            "single_leaf_door": 0.7451,
+            "double_leaf_door": 0.8128,
+            "elevator": 0.508,
+            "stairs": 0.6049,
+            "sink": 0.7358,
+            "urinal": 0.6924,
+            "toilet": 0.7424,
+            "bathtub": 0.572,
+            "squat_toilet": 0.8788,
+            "other_plumbing_fixture": 0.4447,
+            "table": 0.7194,
+            "chair": 0.6238,
+            "bed": 0.4331,
+            "opening": 0.0,
+            "glass": 0.7442,
+            "wall": 0.5347,
+            "concrete_column": 0.7382
+          }
+        },
+        "image": {
+          "total": 79.97,
+          "prim": 78.86,
+          "sem": 62.69,
+          "rend": 99.88,
+          "text": 96.4,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.7537,
+            "single_leaf_door": 0.7451,
+            "double_leaf_door": 0.8128,
+            "elevator": 0.508,
+            "stairs": 0.6049,
+            "sink": 0.7358,
+            "urinal": 0.6924,
+            "toilet": 0.7424,
+            "bathtub": 0.572,
+            "squat_toilet": 0.8788,
+            "other_plumbing_fixture": 0.4447,
+            "table": 0.7194,
+            "chair": 0.6238,
+            "bed": 0.4331,
+            "opening": 0.0,
+            "glass": 0.7442,
+            "wall": 0.5347,
+            "concrete_column": 0.7382
+          }
+        }
+      }
+    },
+    "006": {
+      "routes": {
+        "control": "structural_hybrid",
+        "no_ocr": "architectural",
+        "image": "structural_hybrid"
+      },
+      "scores": {
+        "control": {
+          "total": 87.47,
+          "prim": 90.04,
+          "sem": 71.61,
+          "rend": 99.99,
+          "text": 99.7,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "stairs": 0.902,
+            "drain": 0.7778,
+            "glass": 0.6765,
+            "wall": 0.3547,
+            "concrete_column": 0.7001,
+            "concrete_beam": 0.8858
+          }
+        },
+        "no_ocr": {
+          "total": 66.86,
+          "prim": 89.5,
+          "sem": 3.63,
+          "rend": 99.98,
+          "text": 99.7,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [
+            "sink"
+          ],
+          "classes": {
+            "stairs": 0.0,
+            "sink": 0.0,
+            "drain": 0.0,
+            "glass": 0.0,
+            "wall": 0.2542,
+            "concrete_column": 0.0,
+            "concrete_beam": 0.0
+          }
+        },
+        "image": {
+          "total": 87.47,
+          "prim": 90.04,
+          "sem": 71.61,
+          "rend": 99.99,
+          "text": 99.7,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "stairs": 0.902,
+            "drain": 0.7778,
+            "glass": 0.6765,
+            "wall": 0.3547,
+            "concrete_column": 0.7001,
+            "concrete_beam": 0.8858
+          }
+        }
+      }
+    },
+    "007": {
+      "routes": {
+        "control": "structural_foundation",
+        "no_ocr": "structural_foundation",
+        "image": "structural_foundation"
+      },
+      "scores": {
+        "control": {
+          "total": 93.27,
+          "prim": 93.82,
+          "sem": 85.94,
+          "rend": 99.97,
+          "text": 99.66,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.8943,
+            "wall": 0.712,
+            "concrete_column": 0.8874,
+            "foundation": 0.944
+          }
+        },
+        "no_ocr": {
+          "total": 93.27,
+          "prim": 93.82,
+          "sem": 85.94,
+          "rend": 99.97,
+          "text": 99.66,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.8943,
+            "wall": 0.712,
+            "concrete_column": 0.8874,
+            "foundation": 0.944
+          }
+        },
+        "image": {
+          "total": 93.27,
+          "prim": 93.82,
+          "sem": 85.94,
+          "rend": 99.97,
+          "text": 99.66,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.8943,
+            "wall": 0.712,
+            "concrete_column": 0.8874,
+            "foundation": 0.944
+          }
+        }
+      }
+    },
+    "008": {
+      "routes": {
+        "control": "structural_beam_rebar",
+        "no_ocr": "architectural",
+        "image": "structural_beam_rebar"
+      },
+      "scores": {
+        "control": {
+          "total": 94.54,
+          "prim": 93.38,
+          "sem": 91.8,
+          "rend": 99.73,
+          "text": 97.09,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "concrete_column": 0.9142,
+            "concrete_beam": 0.919,
+            "rebar": 0.9207
+          }
+        },
+        "no_ocr": {
+          "total": 66.94,
+          "prim": 93.22,
+          "sem": 0.0,
+          "rend": 99.72,
+          "text": 97.09,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [
+            "stairs",
+            "glass",
+            "wall"
+          ],
+          "classes": {
+            "stairs": 0.0,
+            "glass": 0.0,
+            "wall": 0.0,
+            "concrete_column": 0.0,
+            "concrete_beam": 0.0,
+            "rebar": 0.0
+          }
+        },
+        "image": {
+          "total": 94.54,
+          "prim": 93.38,
+          "sem": 91.8,
+          "rend": 99.73,
+          "text": 97.09,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "concrete_column": 0.9142,
+            "concrete_beam": 0.919,
+            "rebar": 0.9207
+          }
+        }
+      }
+    },
+    "009": {
+      "routes": {
+        "control": "structural_steel",
+        "no_ocr": "architectural",
+        "image": "architectural"
+      },
+      "scores": {
+        "control": {
+          "total": 80.57,
+          "prim": 77.83,
+          "sem": 66.85,
+          "rend": 99.77,
+          "text": 94.25,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.97,
+            "opening": 0.4145,
+            "wall": 0.5259,
+            "concrete_column": 0.6975,
+            "steel_column": 0.6453,
+            "concrete_beam": 0.7186,
+            "steel_beam": 0.6106,
+            "rebar": 0.7655
+          }
+        },
+        "no_ocr": {
+          "total": 64.45,
+          "prim": 77.47,
+          "sem": 13.62,
+          "rend": 99.78,
+          "text": 94.25,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [
+            "single_leaf_door",
+            "elevator",
+            "stairs",
+            "bed",
+            "glass"
+          ],
+          "classes": {
+            "grid": 0.9067,
+            "single_leaf_door": 0.0,
+            "elevator": 0.0,
+            "stairs": 0.0,
+            "bed": 0.0,
+            "opening": 0.0896,
+            "glass": 0.0,
+            "wall": 0.0769,
+            "concrete_column": 0.697,
+            "steel_column": 0.0,
+            "concrete_beam": 0.0,
+            "steel_beam": 0.0,
+            "rebar": 0.0
+          }
+        },
+        "image": {
+          "total": 64.45,
+          "prim": 77.47,
+          "sem": 13.62,
+          "rend": 99.78,
+          "text": 94.25,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [
+            "single_leaf_door",
+            "elevator",
+            "stairs",
+            "bed",
+            "glass"
+          ],
+          "classes": {
+            "grid": 0.9067,
+            "single_leaf_door": 0.0,
+            "elevator": 0.0,
+            "stairs": 0.0,
+            "bed": 0.0,
+            "opening": 0.0896,
+            "glass": 0.0,
+            "wall": 0.0769,
+            "concrete_column": 0.697,
+            "steel_column": 0.0,
+            "concrete_beam": 0.0,
+            "steel_beam": 0.0,
+            "rebar": 0.0
+          }
+        }
+      }
+    },
+    "010": {
+      "routes": {
+        "control": "structural_steel",
+        "no_ocr": "architectural",
+        "image": "structural_beam_rebar"
+      },
+      "scores": {
+        "control": {
+          "total": 79.91,
+          "prim": 75.76,
+          "sem": 68.24,
+          "rend": 99.8,
+          "text": 91.72,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.9466,
+            "opening": 0.5232,
+            "concrete_column": 0.7131,
+            "concrete_beam": 0.6391,
+            "steel_beam": 0.6044,
+            "rebar": 0.6682
+          }
+        },
+        "no_ocr": {
+          "total": 60.2,
+          "prim": 68.31,
+          "sem": 12.5,
+          "rend": 99.76,
+          "text": 91.72,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [
+            "single_leaf_door",
+            "elevator",
+            "stairs",
+            "bed",
+            "glass",
+            "wall"
+          ],
+          "classes": {
+            "grid": 0.8734,
+            "single_leaf_door": 0.0,
+            "elevator": 0.0,
+            "stairs": 0.0,
+            "bed": 0.0,
+            "opening": 0.0363,
+            "glass": 0.0,
+            "wall": 0.0,
+            "concrete_column": 0.5899,
+            "concrete_beam": 0.0,
+            "steel_beam": 0.0,
+            "rebar": 0.0
+          }
+        },
+        "image": {
+          "total": 72.23,
+          "prim": 68.59,
+          "sem": 52.24,
+          "rend": 99.77,
+          "text": 91.72,
+          "strict_valid": 1,
+          "format_warnings_count": 0,
+          "fp": [],
+          "classes": {
+            "grid": 0.9466,
+            "opening": 0.2227,
+            "concrete_column": 0.6157,
+            "concrete_beam": 0.5953,
+            "steel_beam": 0.6044,
+            "rebar": 0.1499
+          }
+        }
+      }
+    }
+  },
+  "fallbacks": []
+}

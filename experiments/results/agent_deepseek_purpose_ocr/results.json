@@ -1,0 +1,309 @@
+{
+  "perfect_ocr": true,
+  "model": "deepseek/deepseek-v4.1-flash",
+  "summary": {
+    "all": {
+      "tp": 9,
+      "fp": 9,
+      "fn": 0,
+      "tn": 3,
+      "exact": 12
+    },
+    "model": {
+      "tp": 9,
+      "fp": 0,
+      "fn": 0,
+      "tn": 12,
+      "exact": 21
+    }
+  },
+  "cases": [
+    {
+      "case": "case00",
+      "kind": "parking",
+      "degrees": 0,
+      "title": "地下二层汽车库平面图",
+      "positive": true,
+      "all": [
+        "parking"
+      ],
+      "model": [
+        "parking"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case01",
+      "kind": "parking",
+      "degrees": 0,
+      "title": "员工更衣室储物柜平面布置",
+      "positive": false,
+      "all": [
+        "parking"
+      ],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    },
+    {
+      "case": "case02",
+      "kind": "parking",
+      "degrees": 90,
+      "title": "地下二层汽车库平面图",
+      "positive": true,
+      "all": [
+        "parking"
+      ],
+      "model": [
+        "parking"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case03",
+      "kind": "parking",
+      "degrees": 90,
+      "title": "员工更衣室储物柜平面布置",
+      "positive": false,
+      "all": [
+        "parking"
+      ],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    },
+    {
+      "case": "case04",
+      "kind": "parking",
+      "degrees": 15,
+      "title": "地下二层汽车库平面图",
+      "positive": true,
+      "all": [
+        "parking"
+      ],
+      "model": [
+        "parking"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case05",
+      "kind": "parking",
+      "degrees": 15,
+      "title": "员工更衣室储物柜平面布置",
+      "positive": false,
+      "all": [
+        "parking"
+      ],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    },
+    {
+      "case": "case06",
+      "kind": "seating",
+      "degrees": 0,
+      "title": "宴会厅餐桌椅平面布置",
+      "positive": true,
+      "all": [
+        "seating"
+      ],
+      "model": [
+        "seating"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case07",
+      "kind": "seating",
+      "degrees": 0,
+      "title": "机房圆形风机与叶片详图",
+      "positive": false,
+      "all": [
+        "seating"
+      ],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    },
+    {
+      "case": "case08",
+      "kind": "seating",
+      "degrees": 90,
+      "title": "宴会厅餐桌椅平面布置",
+      "positive": true,
+      "all": [
+        "seating"
+      ],
+      "model": [
+        "seating"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case09",
+      "kind": "seating",
+      "degrees": 90,
+      "title": "机房圆形风机与叶片详图",
+      "positive": false,
+      "all": [
+        "seating"
+      ],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    },
+    {
+      "case": "case10",
+      "kind": "seating",
+      "degrees": 15,
+      "title": "宴会厅餐桌椅平面布置",
+      "positive": true,
+      "all": [
+        "seating"
+      ],
+      "model": [
+        "seating"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case11",
+      "kind": "seating",
+      "degrees": 15,
+      "title": "机房圆形风机与叶片详图",
+      "positive": false,
+      "all": [
+        "seating"
+      ],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    },
+    {
+      "case": "case12",
+      "kind": "cross_marks",
+      "degrees": 0,
+      "title": "大厅照明灯具定位图",
+      "positive": true,
+      "all": [
+        "cross_marks"
+      ],
+      "model": [
+        "cross_marks"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case13",
+      "kind": "cross_marks",
+      "degrees": 0,
+      "title": "卫生间地漏排水平面图",
+      "positive": false,
+      "all": [
+        "cross_marks"
+      ],
+      "model": [],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case14",
+      "kind": "cross_marks",
+      "degrees": 90,
+      "title": "大厅照明灯具定位图",
+      "positive": true,
+      "all": [
+        "cross_marks"
+      ],
+      "model": [
+        "cross_marks"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case15",
+      "kind": "cross_marks",
+      "degrees": 90,
+      "title": "卫生间地漏排水平面图",
+      "positive": false,
+      "all": [
+        "cross_marks"
+      ],
+      "model": [],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case16",
+      "kind": "cross_marks",
+      "degrees": 15,
+      "title": "大厅照明灯具定位图",
+      "positive": true,
+      "all": [
+        "cross_marks"
+      ],
+      "model": [
+        "cross_marks"
+      ],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case17",
+      "kind": "cross_marks",
+      "degrees": 15,
+      "title": "卫生间地漏排水平面图",
+      "positive": false,
+      "all": [
+        "cross_marks"
+      ],
+      "model": [],
+      "requests": 2,
+      "fallback": false
+    },
+    {
+      "case": "case18",
+      "kind": "parking",
+      "degrees": 0,
+      "title": "电梯井道平面布置",
+      "positive": false,
+      "all": [],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    },
+    {
+      "case": "case19",
+      "kind": "parking",
+      "degrees": 90,
+      "title": "电梯井道平面布置",
+      "positive": false,
+      "all": [],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    },
+    {
+      "case": "case20",
+      "kind": "parking",
+      "degrees": 15,
+      "title": "电梯井道平面布置",
+      "positive": false,
+      "all": [],
+      "model": [],
+      "requests": 1,
+      "fallback": false
+    }
+  ],
+  "transfer": false,
+  "purpose": true
+}

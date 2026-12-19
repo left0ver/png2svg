@@ -1,0 +1,77 @@
+{
+  "tasks": {
+    "001": {
+      "sha256": "b9f8d948b735522c7f1bfc067cfd4da4337dab648d46392e0253de9bd3be605a",
+      "total": 90.36,
+      "calls": 1,
+      "accepted": [],
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "002": {
+      "sha256": "3552cbddb2e8d9d65b28a92a8bdf7d7ed8a5611d99e48f8d4f6947d2aea0beee",
+      "total": 82.07,
+      "calls": 1,
+      "accepted": [],
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "003": {
+      "sha256": "c2b80a74441b991a94aac284bd2994537ff6ffe54e1e2af1c65d1e5bf02ce2aa",
+      "total": 89.2,
+      "calls": 1,
+      "accepted": [],
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "004": {
+      "sha256": "9e6ef6f0d966eea3161bcba51b713a3d53fb1aa3e9dcd18d4f77fe7e0295cff9",
+      "total": 83.3,
+      "calls": 1,
+      "accepted": [],
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "005": {
+      "sha256": "b1349550e2b426cbfa17f37be65acd51d4f00468531c7760c7352f4752546df0",
+      "total": 79.97,
+      "calls": 1,
+      "accepted": [],
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "006": {
+      "sha256": "6e91da6fa2879ecc81626cd698638c08ca066bd92752ed19a99c2e4eb642d210",
+      "total": 87.47,
+      "calls": 1,
+      "accepted": [],
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "007": {
+      "sha256": "15f10e4a241685318ddba035707cf395825a287917b865cfc9dc35f9ac417523",
+      "total": 93.27,
+      "calls": 1,
+      "accepted": [],
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "008": {
+      "sha256": "6d3f46d3263843c7486735b91c93f8b80285347daf071415351dd689b6e748ee",
+      "total": 94.54,
+      "calls": 1,
+      "accepted": [],
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "009": {
+      "sha256": "7e1dd23300638bf5deb5a1c4b8ca936d3bcd3839a6fd7c14cb207707bf75a8a8",
+      "total": 80.57,
+      "calls": 1,
+      "accepted": [],
+      "model": "deepseek/deepseek-v4.1-flash"
+    },
+    "010": {
+      "sha256": "3e294675c00db48f5e974ef8cb244584a92ac42c3791677d08c02e84546e6c0f",
+      "total": 79.91,
+      "calls": 1,
+      "accepted": [],
+      "model": "deepseek/deepseek-v4.1-flash"
+    }
+  },
+  "identical_to_offline": 10,
+  "replayed": 10,
+  "mean": 86.066
+}

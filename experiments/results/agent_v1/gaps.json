@@ -1,0 +1,732 @@
+{
+  "summary": {
+    "semantic": 75.409,
+    "matched_reference_f1": 94.122,
+    "matched": 16705,
+    "extra": 2293,
+    "unmatched": {
+      "LINE": 2694,
+      "ARC": 725,
+      "CIRCLE": 185
+    },
+    "fn_total": 5818.581,
+    "fn_unmatched": 2868.914,
+    "fn_unmatched_pct": 49.31
+  },
+  "tasks": {
+    "001": {
+      "sha256": "b9f8d948b735522c7f1bfc067cfd4da4337dab648d46392e0253de9bd3be605a",
+      "primitives": 88.4382,
+      "matched": 492,
+      "extra": 37,
+      "unmatched": {
+        "LINE": 75,
+        "ARC": 1
+      },
+      "semantic": 83.6627,
+      "matched_reference_f1": 95.1192,
+      "classes": {
+        "grid": {
+          "f1": 97.121,
+          "fn_total": 0.049488,
+          "fn_unmatched": 0.0,
+          "fn_matched": 0.049488,
+          "fp_total": 1.298204
+        },
+        "single_leaf_door": {
+          "f1": 80.194,
+          "fn_total": 0.099474,
+          "fn_unmatched": 0.0,
+          "fn_matched": 0.099474,
+          "fp_total": 1.827153
+        },
+        "double_leaf_door": {
+          "f1": 92.621,
+          "fn_total": 7.244761,
+          "fn_unmatched": 1.0,
+          "fn_matched": 6.244761,
+          "fp_total": 1.158058
+        },
+        "stairs": {
+          "f1": 73.873,
+          "fn_total": 17.777195,
+          "fn_unmatched": 11.0,
+          "fn_matched": 6.777195,
+          "fp_total": 5.723298
+        },
+        "glass": {
+          "f1": 70.279,
+          "fn_total": 49.647337,
+          "fn_unmatched": 19.0,
+          "fn_matched": 30.647337,
+          "fp_total": 6.475064
+        },
+        "wall": {
+          "f1": 71.552,
+          "fn_total": 68.11995,
+          "fn_unmatched": 37.0,
+          "fn_matched": 31.11995,
+          "fp_total": 11.454809
+        },
+        "concrete_column": {
+          "f1": 100.0,
+          "fn_total": 0.0,
+          "fn_unmatched": 0.0,
+          "fn_matched": 0.0,
+          "fp_total": 0.0
+        }
+      }
+    },
+    "002": {
+      "sha256": "3552cbddb2e8d9d65b28a92a8bdf7d7ed8a5611d99e48f8d4f6947d2aea0beee",
+      "primitives": 77.8034,
+      "matched": 696,
+      "extra": 162,
+      "unmatched": {
+        "LINE": 108,
+        "ARC": 3
+      },
+      "semantic": 71.0166,
+      "matched_reference_f1": 94.4502,
+      "classes": {
+        "grid": {
+          "f1": 87.035,
+          "fn_total": 3.128356,
+          "fn_unmatched": 0.0,
+          "fn_matched": 3.128356,
+          "fp_total": 0.00053
+        },
+        "single_leaf_door": {
+          "f1": 93.901,
+          "fn_total": 6.248614,
+          "fn_unmatched": 0.0,
+          "fn_matched": 6.248614,
+          "fp_total": 0.213832
+        },
+        "double_leaf_door": {
+          "f1": 95.739,
+          "fn_total": 1.338563,
+          "fn_unmatched": 0.0,
+          "fn_matched": 1.338563,
+          "fp_total": 1.022581
+        },
+        "elevator": {
+          "f1": 52.986,
+          "fn_total": 50.3046,
+          "fn_unmatched": 16.185366,
+          "fn_matched": 34.119234,
+          "fp_total": 39.98648
+        },
+        "stairs": {
+          "f1": 61.071,
+          "fn_total": 33.341175,
+          "fn_unmatched": 17.0,
+          "fn_matched": 16.341175,
+          "fp_total": 27.41919
+        },
+        "opening": {
+          "f1": 71.918,
+          "fn_total": 15.293368,
+          "fn_unmatched": 0.5,
+          "fn_matched": 14.793368,
+          "fp_total": 1.200867
+        },
+        "glass": {
+          "f1": 49.183,
+          "fn_total": 9.584931,
+          "fn_unmatched": 3.968571,
+          "fn_matched": 5.616359,
+          "fp_total": 4.691153
+        },
+        "wall": {
+          "f1": 56.3,
+          "fn_total": 212.766875,
+          "fn_unmatched": 70.346063,
+          "fn_matched": 142.420812,
+          "fp_total": 50.022024
+        }
+      }
+    },
+    "003": {
+      "sha256": "c2b80a74441b991a94aac284bd2994537ff6ffe54e1e2af1c65d1e5bf02ce2aa",
+      "primitives": 89.1446,
+      "matched": 451,
+      "extra": 69,
+      "unmatched": {
+        "LINE": 31
+      },
+      "semantic": 80.3042,
+      "matched_reference_f1": 94.8468,
+      "classes": {
+        "grid": {
+          "f1": 94.747,
+          "fn_total": 2.00766,
+          "fn_unmatched": 0.0,
+          "fn_matched": 2.00766,
+          "fp_total": 0.006595
+        },
+        "single_leaf_door": {
+          "f1": 98.587,
+          "fn_total": 0.055744,
+          "fn_unmatched": 0.0,
+          "fn_matched": 0.055744,
+          "fp_total": 0.0
+        },
+        "double_leaf_door": {
+          "f1": 74.627,
+          "fn_total": 20.474586,
+          "fn_unmatched": 6.0,
+          "fn_matched": 14.474586,
+          "fp_total": 2.414758
+        },
+        "elevator": {
+          "f1": 67.896,
+          "fn_total": 17.74089,
+          "fn_unmatched": 12.0,
+          "fn_matched": 5.74089,
+          "fp_total": 0.054113
+        },
+        "stairs": {
+          "f1": 79.146,
+          "fn_total": 11.376694,
+          "fn_unmatched": 1.0,
+          "fn_matched": 10.376694,
+          "fp_total": 5.28826
+        },
+        "glass": {
+          "f1": 71.881,
+          "fn_total": 15.508157,
+          "fn_unmatched": 6.0,
+          "fn_matched": 9.508157,
+          "fp_total": 6.766791
+        },
+        "wall": {
+          "f1": 75.246,
+          "fn_total": 27.979573,
+          "fn_unmatched": 6.0,
+          "fn_matched": 21.979573,
+          "fp_total": 50.543727
+        }
+      }
+    },
+    "004": {
+      "sha256": "9e6ef6f0d966eea3161bcba51b713a3d53fb1aa3e9dcd18d4f77fe7e0295cff9",
+      "primitives": 80.0122,
+      "matched": 2066,
+      "extra": 249,
+      "unmatched": {
+        "ARC": 160,
+        "LINE": 477,
+        "CIRCLE": 11
+      },
+      "semantic": 71.9717,
+      "matched_reference_f1": 87.8673,
+      "classes": {
+        "grid": {
+          "f1": 85.887,
+          "fn_total": 11.563528,
+          "fn_unmatched": 0.0,
+          "fn_matched": 11.563528,
+          "fp_total": 2.619686
+        },
+        "single_leaf_door": {
+          "f1": 86.406,
+          "fn_total": 7.782827,
+          "fn_unmatched": 3.0,
+          "fn_matched": 4.782827,
+          "fp_total": 6.130736
+        },
+        "double_leaf_door": {
+          "f1": 80.992,
+          "fn_total": 26.120095,
+          "fn_unmatched": 16.25,
+          "fn_matched": 9.870095,
+          "fp_total": 8.910407
+        },
+        "elevator": {
+          "f1": 75.383,
+          "fn_total": 7.445295,
+          "fn_unmatched": 0.0,
+          "fn_matched": 7.445295,
+          "fp_total": 1.018497
+        },
+        "stairs": {
+          "f1": 62.626,
+          "fn_total": 121.78913,
+          "fn_unmatched": 101.0,
+          "fn_matched": 20.78913,
+          "fp_total": 32.531592
+        },
+        "sink": {
+          "f1": 93.262,
+          "fn_total": 1.0,
+          "fn_unmatched": 1.0,
+          "fn_matched": 0.0,
+          "fp_total": 37.0
+        },
+        "urinal": {
+          "f1": 41.29,
+          "fn_total": 103.851298,
+          "fn_unmatched": 77.0,
+          "fn_matched": 26.851298,
+          "fp_total": 19.091045
+        },
+        "squat_toilet": {
+          "f1": 81.325,
+          "fn_total": 72.304441,
+          "fn_unmatched": 59.0,
+          "fn_matched": 13.304441,
+          "fp_total": 10.223847
+        },
+        "other_plumbing_fixture": {
+          "f1": 53.123,
+          "fn_total": 130.671819,
+          "fn_unmatched": 99.0,
+          "fn_matched": 31.671819,
+          "fp_total": 34.037059
+        },
+        "table": {
+          "f1": 73.991,
+          "fn_total": 3.024289,
+          "fn_unmatched": 1.0,
+          "fn_matched": 2.024289,
+          "fp_total": 1.13613
+        },
+        "sofa": {
+          "f1": 59.405,
+          "fn_total": 140.768824,
+          "fn_unmatched": 92.0,
+          "fn_matched": 48.768824,
+          "fp_total": 44.053529
+        },
+        "opening": {
+          "f1": 70.622,
+          "fn_total": 1.349263,
+          "fn_unmatched": 0.5,
+          "fn_matched": 0.849263,
+          "fp_total": 0.070644
+        },
+        "glass": {
+          "f1": 59.84,
+          "fn_total": 53.903604,
+          "fn_unmatched": 38.550833,
+          "fn_matched": 15.352771,
+          "fp_total": 33.184925
+        },
+        "wall": {
+          "f1": 55.424,
+          "fn_total": 251.520574,
+          "fn_unmatched": 124.699167,
+          "fn_matched": 126.821407,
+          "fp_total": 104.938699
+        },
+        "concrete_column": {
+          "f1": 100.0,
+          "fn_total": 0.0,
+          "fn_unmatched": 0.0,
+          "fn_matched": 0.0,
+          "fp_total": 0.0
+        }
+      }
+    },
+    "005": {
+      "sha256": "b1349550e2b426cbfa17f37be65acd51d4f00468531c7760c7352f4752546df0",
+      "primitives": 78.8569,
+      "matched": 4099,
+      "extra": 452,
+      "unmatched": {
+        "ARC": 495,
+        "CIRCLE": 151,
+        "LINE": 759
+      },
+      "semantic": 62.6891,
+      "matched_reference_f1": 89.1274,
+      "classes": {
+        "grid": {
+          "f1": 75.367,
+          "fn_total": 29.357493,
+          "fn_unmatched": 0.0,
+          "fn_matched": 29.357493,
+          "fp_total": 3.876063
+        },
+        "single_leaf_door": {
+          "f1": 74.506,
+          "fn_total": 67.129391,
+          "fn_unmatched": 22.638298,
+          "fn_matched": 44.491093,
+          "fp_total": 75.567572
+        },
+        "double_leaf_door": {
+          "f1": 81.285,
+          "fn_total": 0.739515,
+          "fn_unmatched": 0.0,
+          "fn_matched": 0.739515,
+          "fp_total": 2.493049
+        },
+        "elevator": {
+          "f1": 50.803,
+          "fn_total": 20.793082,
+          "fn_unmatched": 14.0,
+          "fn_matched": 6.793082,
+          "fp_total": 5.776535
+        },
+        "stairs": {
+          "f1": 60.486,
+          "fn_total": 67.333597,
+          "fn_unmatched": 30.0,
+          "fn_matched": 37.333597,
+          "fp_total": 24.055388
+        },
+        "sink": {
+          "f1": 73.582,
+          "fn_total": 651.132665,
+          "fn_unmatched": 643.0,
+          "fn_matched": 8.132665,
+          "fp_total": 12.249801
+        },
+        "urinal": {
+          "f1": 69.242,
+          "fn_total": 18.040411,
+          "fn_unmatched": 18.0,
+          "fn_matched": 0.040411,
+          "fp_total": 3.261389
+        },
+        "toilet": {
+          "f1": 74.238,
+          "fn_total": 59.526764,
+          "fn_unmatched": 22.0,
+          "fn_matched": 37.526764,
+          "fp_total": 107.099287
+        },
+        "bathtub": {
+          "f1": 57.204,
+          "fn_total": 388.601329,
+          "fn_unmatched": 273.517813,
+          "fn_matched": 115.083516,
+          "fp_total": 152.891618
+        },
+        "squat_toilet": {
+          "f1": 87.879,
+          "fn_total": 14.266547,
+          "fn_unmatched": 10.0,
+          "fn_matched": 4.266547,
+          "fp_total": 1.108558
+        },
+        "other_plumbing_fixture": {
+          "f1": 44.472,
+          "fn_total": 51.645053,
+          "fn_unmatched": 6.482187,
+          "fn_matched": 45.162865,
+          "fp_total": 16.872746
+        },
+        "table": {
+          "f1": 71.945,
+          "fn_total": 11.833118,
+          "fn_unmatched": 2.0,
+          "fn_matched": 9.833118,
+          "fp_total": 0.167111
+        },
+        "chair": {
+          "f1": 62.38,
+          "fn_total": 61.098901,
+          "fn_unmatched": 24.0,
+          "fn_matched": 37.098901,
+          "fp_total": 38.894424
+        },
+        "bed": {
+          "f1": 43.307,
+          "fn_total": 91.092849,
+          "fn_unmatched": 59.0,
+          "fn_matched": 32.092849,
+          "fp_total": 129.802623
+        },
+        "opening": {
+          "f1": 0.0,
+          "fn_total": 7.146516,
+          "fn_unmatched": 2.0,
+          "fn_matched": 5.146516,
+          "fp_total": 0.0
+        },
+        "glass": {
+          "f1": 74.418,
+          "fn_total": 26.61151,
+          "fn_unmatched": 16.0,
+          "fn_matched": 10.61151,
+          "fp_total": 49.158524
+        },
+        "wall": {
+          "f1": 53.471,
+          "fn_total": 336.75709,
+          "fn_unmatched": 104.648936,
+          "fn_matched": 232.108154,
+          "fp_total": 249.605052
+        },
+        "concrete_column": {
+          "f1": 73.819,
+          "fn_total": 104.267607,
+          "fn_unmatched": 5.712766,
+          "fn_matched": 98.554841,
+          "fp_total": 10.538113
+        }
+      }
+    },
+    "006": {
+      "sha256": "6e91da6fa2879ecc81626cd698638c08ca066bd92752ed19a99c2e4eb642d210",
+      "primitives": 90.0407,
+      "matched": 841,
+      "extra": 102,
+      "unmatched": {
+        "CIRCLE": 12,
+        "LINE": 35
+      },
+      "semantic": 71.6141,
+      "matched_reference_f1": 95.9344,
+      "classes": {
+        "stairs": {
+          "f1": 90.195,
+          "fn_total": 4.399353,
+          "fn_unmatched": 0.0,
+          "fn_matched": 4.399353,
+          "fp_total": 0.297007
+        },
+        "drain": {
+          "f1": 77.778,
+          "fn_total": 1.0,
+          "fn_unmatched": 1.0,
+          "fn_matched": 0.0,
+          "fp_total": 3.0
+        },
+        "glass": {
+          "f1": 67.652,
+          "fn_total": 20.155951,
+          "fn_unmatched": 11.0,
+          "fn_matched": 9.155951,
+          "fp_total": 0.505205
+        },
+        "wall": {
+          "f1": 35.473,
+          "fn_total": 51.226588,
+          "fn_unmatched": 2.23,
+          "fn_matched": 48.996588,
+          "fp_total": 39.031607
+        },
+        "concrete_column": {
+          "f1": 70.009,
+          "fn_total": 84.9141,
+          "fn_unmatched": 2.88944,
+          "fn_matched": 82.024659,
+          "fp_total": 4.608286
+        },
+        "concrete_beam": {
+          "f1": 88.578,
+          "fn_total": 25.276617,
+          "fn_unmatched": 3.88056,
+          "fn_matched": 21.396057,
+          "fp_total": 28.487086
+        }
+      }
+    },
+    "007": {
+      "sha256": "15f10e4a241685318ddba035707cf395825a287917b865cfc9dc35f9ac417523",
+      "primitives": 93.822,
+      "matched": 2051,
+      "extra": 130,
+      "unmatched": {
+        "LINE": 70
+      },
+      "semantic": 85.9408,
+      "matched_reference_f1": 99.5731,
+      "classes": {
+        "grid": {
+          "f1": 89.426,
+          "fn_total": 3.033475,
+          "fn_unmatched": 0.0,
+          "fn_matched": 3.033475,
+          "fp_total": 2.201657
+        },
+        "wall": {
+          "f1": 71.199,
+          "fn_total": 10.07651,
+          "fn_unmatched": 0.0,
+          "fn_matched": 10.07651,
+          "fp_total": 0.150666
+        },
+        "concrete_column": {
+          "f1": 88.743,
+          "fn_total": 61.812946,
+          "fn_unmatched": 11.0,
+          "fn_matched": 50.812946,
+          "fp_total": 5.613688
+        },
+        "foundation": {
+          "f1": 94.395,
+          "fn_total": 24.226905,
+          "fn_unmatched": 0.0,
+          "fn_matched": 24.226905,
+          "fp_total": 9.825578
+        }
+      }
+    },
+    "008": {
+      "sha256": "6d3f46d3263843c7486735b91c93f8b80285347daf071415351dd689b6e748ee",
+      "primitives": 93.3752,
+      "matched": 1108,
+      "extra": 120,
+      "unmatched": {
+        "LINE": 22
+      },
+      "semantic": 91.7975,
+      "matched_reference_f1": 99.1255,
+      "classes": {
+        "concrete_column": {
+          "f1": 91.421,
+          "fn_total": 14.475785,
+          "fn_unmatched": 0.0,
+          "fn_matched": 14.475785,
+          "fp_total": 0.591711
+        },
+        "concrete_beam": {
+          "f1": 91.903,
+          "fn_total": 14.236269,
+          "fn_unmatched": 2.0,
+          "fn_matched": 12.236269,
+          "fp_total": 35.982671
+        },
+        "rebar": {
+          "f1": 92.068,
+          "fn_total": 42.467305,
+          "fn_unmatched": 17.0,
+          "fn_matched": 25.467305,
+          "fp_total": 15.692846
+        }
+      }
+    },
+    "009": {
+      "sha256": "7e1dd23300638bf5deb5a1c4b8ca936d3bcd3839a6fd7c14cb207707bf75a8a8",
+      "primitives": 77.83,
+      "matched": 1557,
+      "extra": 341,
+      "unmatched": {
+        "CIRCLE": 11,
+        "ARC": 2,
+        "LINE": 354
+      },
+      "semantic": 66.8493,
+      "matched_reference_f1": 93.1936,
+      "classes": {
+        "grid": {
+          "f1": 97.005,
+          "fn_total": 1.01703,
+          "fn_unmatched": 0.0,
+          "fn_matched": 1.01703,
+          "fp_total": 1.205506
+        },
+        "opening": {
+          "f1": 41.447,
+          "fn_total": 165.371845,
+          "fn_unmatched": 20.305879,
+          "fn_matched": 145.065966,
+          "fp_total": 105.503599
+        },
+        "wall": {
+          "f1": 52.587,
+          "fn_total": 28.536915,
+          "fn_unmatched": 2.292333,
+          "fn_matched": 26.244582,
+          "fp_total": 9.119554
+        },
+        "concrete_column": {
+          "f1": 69.755,
+          "fn_total": 65.211798,
+          "fn_unmatched": 19.199999,
+          "fn_matched": 46.011799,
+          "fp_total": 10.772082
+        },
+        "steel_column": {
+          "f1": 64.534,
+          "fn_total": 2.674121,
+          "fn_unmatched": 2.0,
+          "fn_matched": 0.674121,
+          "fp_total": 0.240585
+        },
+        "concrete_beam": {
+          "f1": 71.864,
+          "fn_total": 103.804085,
+          "fn_unmatched": 26.204946,
+          "fn_matched": 77.599138,
+          "fp_total": 91.757898
+        },
+        "steel_beam": {
+          "f1": 61.058,
+          "fn_total": 40.034304,
+          "fn_unmatched": 4.0,
+          "fn_matched": 36.034304,
+          "fp_total": 69.14272
+        },
+        "rebar": {
+          "f1": 76.545,
+          "fn_total": 16.755994,
+          "fn_unmatched": 3.0,
+          "fn_matched": 13.755994,
+          "fp_total": 9.745131
+        }
+      }
+    },
+    "010": {
+      "sha256": "3e294675c00db48f5e974ef8cb244584a92ac42c3791677d08c02e84546e6c0f",
+      "primitives": 75.763,
+      "matched": 3344,
+      "extra": 631,
+      "unmatched": {
+        "LINE": 763,
+        "ARC": 64
+      },
+      "semantic": 68.2438,
+      "matched_reference_f1": 91.9864,
+      "classes": {
+        "grid": {
+          "f1": 94.658,
+          "fn_total": 6.99763,
+          "fn_unmatched": 0.0,
+          "fn_matched": 6.99763,
+          "fp_total": 0.015153
+        },
+        "opening": {
+          "f1": 52.321,
+          "fn_total": 553.993463,
+          "fn_unmatched": 228.572184,
+          "fn_matched": 325.421279,
+          "fp_total": 357.974258
+        },
+        "concrete_column": {
+          "f1": 71.307,
+          "fn_total": 204.989697,
+          "fn_unmatched": 44.869022,
+          "fn_matched": 160.120674,
+          "fp_total": 28.500817
+        },
+        "concrete_beam": {
+          "f1": 63.913,
+          "fn_total": 645.272854,
+          "fn_unmatched": 339.969541,
+          "fn_matched": 305.303313,
+          "fp_total": 393.587628
+        },
+        "steel_beam": {
+          "f1": 60.44,
+          "fn_total": 42.885522,
+          "fn_unmatched": 7.5,
+          "fn_matched": 35.385522,
+          "fp_total": 4.256085
+        },
+        "rebar": {
+          "f1": 66.824,
+          "fn_total": 73.177763,
+          "fn_unmatched": 47.0,
+          "fn_matched": 26.177763,
+          "fp_total": 43.81042
+        }
+      }
+    }
+  }
+}

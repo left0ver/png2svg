@@ -1,0 +1,307 @@
+{
+  "summary": {
+    "route": {
+      "mean_delta": 0.0,
+      "positive_sum": 0.0,
+      "negative_sum": 0.0
+    },
+    "regions": {
+      "mean_delta": 0.027,
+      "positive_sum": 0.63,
+      "negative_sum": -0.36
+    },
+    "label": {
+      "mean_delta": -0.028,
+      "positive_sum": 0.21,
+      "negative_sum": -0.49
+    },
+    "rescan": {
+      "mean_delta": 0.006,
+      "positive_sum": 0.07,
+      "negative_sum": -0.01
+    },
+    "fit": {
+      "mean_delta": 0.174,
+      "positive_sum": 1.74,
+      "negative_sum": 0.0
+    }
+  },
+  "tasks": {
+    "001": [
+      {
+        "revision": "A",
+        "action": "route",
+        "total": 90.36,
+        "change": 0.0
+      },
+      {
+        "revision": "B",
+        "parent": "A",
+        "action": "regions",
+        "total": 90.45,
+        "change": 0.09,
+        "sha256": "b24038cc4fdfed92252b68991aeb6de81cc01e3a2939a3d16af9959a94a3bfce"
+      }
+    ],
+    "002": [
+      {
+        "revision": "A",
+        "action": "route",
+        "total": 82.07,
+        "change": 0.0
+      },
+      {
+        "revision": "B",
+        "parent": "A",
+        "action": "regions",
+        "total": 81.89,
+        "change": -0.18,
+        "sha256": "088e7af7b13035e37ce50b301a22edd616e4d1f93c31e7e7130e24d8b150854d"
+      }
+    ],
+    "003": [
+      {
+        "revision": "A",
+        "action": "route",
+        "total": 89.2,
+        "change": 0.0
+      },
+      {
+        "revision": "B",
+        "parent": "A",
+        "action": "regions",
+        "total": 89.16,
+        "change": -0.04,
+        "sha256": "9019ecfc8eacdeb0d839562ee6a92ca49f4d2191d6ffbdcb563c1eacd67f7229"
+      },
+      {
+        "revision": "C3",
+        "parent": "B",
+        "action": "label",
+        "total": 88.67,
+        "change": -0.49,
+        "sha256": "8891b79ed3ac4892cb37b47427d939ef70aef4aa5af176124eff4799112215eb"
+      }
+    ],
+    "004": [
+      {
+        "revision": "A",
+        "action": "route",
+        "total": 83.3,
+        "change": 0.0
+      },
+      {
+        "revision": "B",
+        "parent": "A",
+        "action": "regions",
+        "total": 83.23,
+        "change": -0.07,
+        "sha256": "1826d86eeee732d37cd109cda14cf938a63f2fc4535de46d988f57c2317aa617"
+      },
+      {
+        "revision": "C1",
+        "parent": "B",
+        "action": "rescan",
+        "total": 83.22,
+        "change": -0.01,
+        "sha256": "147aa13b2b439364aa9dfd74ccd640d62dfbe81f756f04a77843600db7a1408a"
+      }
+    ],
+    "005": [
+      {
+        "revision": "A",
+        "action": "route",
+        "total": 79.97,
+        "change": 0.0
+      },
+      {
+        "revision": "B",
+        "parent": "A",
+        "action": "regions",
+        "total": 79.98,
+        "change": 0.01,
+        "sha256": "29b0f394dec12907416baca7bf4eaadc6d59a22cc35ef2bee829d1d6b11ed375"
+      },
+      {
+        "revision": "C1",
+        "parent": "B",
+        "action": "fit",
+        "total": 80.26,
+        "change": 0.28,
+        "sha256": "ceee1d54c379c1434324e6c835b6a4db2c7f37f7d98edccbc57052d32c3f2b02"
+      },
+      {
+        "revision": "C2",
+        "parent": "C1",
+        "action": "fit",
+        "total": 81.0,
+        "change": 0.74,
+        "sha256": "486c87b51e9eeccceadc31bbfb285a91a96d0f0d6f5f3dc2df4a1dae051bf605"
+      }
+    ],
+    "006": [
+      {
+        "revision": "A",
+        "action": "route",
+        "total": 87.47,
+        "change": 0.0
+      },
+      {
+        "revision": "B",
+        "parent": "A",
+        "action": "regions",
+        "total": 88.0,
+        "change": 0.53,
+        "sha256": "4b6d2f7f0bc91e2960a39f81f2d284fed062d03d74953bfe5f7feede0d052d61"
+      },
+      {
+        "revision": "C1",
+        "parent": "B",
+        "action": "rescan",
+        "total": 88.05,
+        "change": 0.05,
+        "sha256": "aaf16db169bfd52b1b5b80e7dafafd41e2e3b913215748291e3eb26d92b647dc"
+      },
+      {
+        "revision": "C3",
+        "parent": "C1",
+        "action": "label",
+        "total": 88.26,
+        "change": 0.21,
+        "sha256": "13f484776bfdde148560bb851ed99612c84de0dfd19f4d954eea85e961eb1255"
+      }
+    ],
+    "007": [
+      {
+        "revision": "A",
+        "action": "route",
+        "total": 93.27,
+        "change": 0.0
+      }
+    ],
+    "008": [
+      {
+        "revision": "A",
+        "action": "route",
+        "total": 94.54,
+        "change": 0.0
+      },
+      {
+        "revision": "B",
+        "parent": "A",
+        "action": "regions",
+        "total": 94.49,
+        "change": -0.05,
+        "sha256": "9d2c0317142314718260c88fa78a1f729876c43a43f5459757945b94b22181b1"
+      }
+    ],
+    "009": [
+      {
+        "revision": "A",
+        "action": "route",
+        "total": 80.57,
+        "change": 0.0
+      },
+      {
+        "revision": "B",
+        "parent": "A",
+        "action": "regions",
+        "total": 80.55,
+        "change": -0.02,
+        "sha256": "6f4e052fa33c3f060bc7a3af03760ca9ffa422db3f342783b674f7e8234eac0d"
+      },
+      {
+        "revision": "C1",
+        "parent": "B",
+        "action": "rescan",
+        "total": 80.57,
+        "change": 0.02,
+        "sha256": "284a3753819529ec604aee7d23780c1a57d217dfaea58bb892a4263c614305ff"
+      }
+    ],
+    "010": [
+      {
+        "revision": "A",
+        "action": "route",
+        "total": 79.91,
+        "change": 0.0
+      },
+      {
+        "revision": "B",
+        "parent": "A",
+        "action": "regions",
+        "total": 79.91,
+        "change": 0.0,
+        "sha256": "7da0e0681269d4dc089104db985198f15c79a23db25db845329c80775c07c959"
+      },
+      {
+        "revision": "C1",
+        "parent": "B",
+        "action": "fit",
+        "total": 80.63,
+        "change": 0.72,
+        "sha256": "f038361d8a1c3fc52b8d3df97b3e060e70beb4fc23c635121d3d26773d59cd7f"
+      },
+      {
+        "revision": "C3",
+        "parent": "C1",
+        "action": "rescan",
+        "total": 80.63,
+        "change": 0.0,
+        "sha256": "835f30474f08018994a6e965ad5225cdebc19b3ae419f7619aae52b016639c79"
+      }
+    ]
+  },
+  "selection_limits": [
+    {
+      "arms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "best_single_mean": 86.245,
+      "best_per_drawing_mean": 86.329,
+      "room_from_selection": 0.084
+    },
+    {
+      "arms": [
+        "A",
+        "B",
+        "C",
+        "offline",
+        "full"
+      ],
+      "best_single_mean": 86.294,
+      "best_per_drawing_mean": 86.345,
+      "room_from_selection": 0.051
+    },
+    {
+      "arms": [
+        "A",
+        "B",
+        "C",
+        "offline",
+        "full",
+        "all_fits"
+      ],
+      "best_single_mean": 86.294,
+      "best_per_drawing_mean": 86.355,
+      "room_from_selection": 0.061
+    },
+    {
+      "arms": [
+        "A",
+        "B",
+        "C",
+        "offline",
+        "full",
+        "all_fits",
+        "opposite",
+        "density"
+      ],
+      "best_single_mean": 86.294,
+      "best_per_drawing_mean": 86.356,
+      "room_from_selection": 0.062
+    }
+  ]
+}

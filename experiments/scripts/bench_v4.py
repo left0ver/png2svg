@@ -107,7 +107,7 @@ def check_dataset_integrity() -> dict[str, Any]:
         if not line:
             continue
         sha, path = line.split(None, 1)
-        expected[path.strip()] = sha.strip()
+        expected[str(ROOT / path.strip())] = sha.strip()
 
     actual: dict[str, str] = {}
     for dirpath, dirnames, filenames in os.walk(DATASET):

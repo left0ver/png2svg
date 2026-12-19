@@ -2,7 +2,17 @@
 
 面向阿里云天池 **532537（第二届国际工程智能大赛 · 工程智能图模 CAD+ 赛道 — 工程图纸矢量重建 PNG2SVG）** 的离线高精重建与并发 VLM 审校系统。
 
-核心设计原则：**重确定性离线引擎（纯 ONNX + 计算几何）扛 85%+ 核心分数，轻量固定并发 VLM 审校做视觉终检与长尾纠错**（零 PyTorch 运行时依赖、GPU→CPU 自动回退、完全适配复赛 90 题断网内网 + 指定国产模型 API 环境）。
+主流程用 ONNX 和计算几何恢复可编辑图元，可选 VLM 审校。另提供模型直接选算法、选区域、看反馈并回退的实验入口。各版本分数来自 **10 张公开样题**，不能直接推算初赛排名或分数。输入图的墨迹覆盖率只用于检查几何变化。
+
+### 模型参与重建的对照实验
+
+公开 10 题配对评测中，重建电梯部件并重新判断附近笔画的归属后，**Offline 从 86.066 提到 86.517，Full 从 86.294 提到 86.745**。两条路线都是 4 题提高、6 题持平。新增的 0.451 分中，重建部件贡献 0.386，修正周围笔画贡献 0.065。让 DeepSeek 判断物理关系与使用几何规则得到相同的 SVG，尚未观察到新增模型调用的独立收益。
+
+默认流程保持原样。单图可用 `pipeline_v4.py --no-vlm --lift-roles` 在本机启用两步，或用 `--no-vlm --fit-lifts` 只重建部件。Full 的数字来自冻结的历史推理。本节的 DeepSeek 实验只使用公开样题或合成数据。另有独立的 [Terra 运行入口](experiments/scripts/run_terra.py)，需要显式选择联网推理或离线回放。
+
+同轮全图算法选择 A 为 86.066，追加区域工具 B 为 86.093，反馈迭代 C 为 86.245。离线启用全部预计算 CAD 候选的对照为 86.251。
+
+[实验结论与离线复现](docs/AGENT_EXPERIMENTS.md) · [分部件重建](experiments/results/agent_deepseek_lift/results.json) · [笔画归属](experiments/results/agent_deepseek_relations/results.json) · [A、B、C 逐题成绩](experiments/results/agent_v1/report.md)
 
 ---
 
@@ -130,7 +140,25 @@ LD_LIBRARY_PATH=$(printf '%s:' .venv-tools/lib/python3.12/site-packages/nvidia/*
   AI4E-2026-public-png2svg/001/input/drawing.png ./out_001.svg --vlm
 ```
 
-### 3. 官方评分与全量 10 题评测 / 审计
+### 3. Terra 单图重建与离线回放
+
+[`run_terra.py`](experiments/scripts/run_terra.py) 使用 Sandbase 的 `openai/gpt-6.1-terra` 选择图纸处理分支、复核局部构件并判断笔画归属。联网模式需要通过环境变量 `PNG2SVG_VLM_API_KEY` 提供密钥。它会把派生预览、局部图和 OCR 提示发送到 Sandbase，请只使用允许发送的图纸。输出目录中包含模型回答，请将其保留在本地。
+
+```bash
+export LD_LIBRARY_PATH=$(printf '%s:' .venv-tools/lib/python3.12/site-packages/nvidia/*/lib)
+image=AI4E-2026-public-png2svg/001/input/drawing.png
+run=experiments/workspaces/terra
+.venv-tools/bin/python experiments/scripts/run_terra.py "$image" \
+  --out "$run" --send-previews-to-sandbase
+
+# 离线回放只读取相同提示与预览对应的缓存，缺少记录时停止
+.venv-tools/bin/python experiments/scripts/run_terra.py "$image" \
+  --out experiments/workspaces/terra-replay --replay "$run"
+```
+
+批量生成后可用 [pack_preliminary.py](experiments/scripts/pack_preliminary.py) 校验来源、文件名、画布、图元与类别并生成 ZIP。打包脚本不会上传文件。
+
+### 4. 官方评分与全量 10 题评测 / 审计
 ```bash
 # 单题官方评分（务必设置 SVG_TEXT_BROWSER 指向系统 Chrome，否则 Playwright 会超时）
 SVG_TEXT_BROWSER=/usr/bin/google-chrome-stable \

@@ -1,0 +1,3976 @@
+{
+  "summary": {
+    "A": {
+      "total": 86.066,
+      "sem": 75.408,
+      "valid": 10,
+      "fp": 0
+    },
+    "model": {
+      "total": 86.093,
+      "sem": 75.50399999999999,
+      "valid": 10,
+      "fp": 0
+    },
+    "opposite": {
+      "total": 86.088,
+      "sem": 75.487,
+      "valid": 10,
+      "fp": 0
+    },
+    "density": {
+      "total": 86.1,
+      "sem": 75.52199999999999,
+      "valid": 10,
+      "fp": 0
+    }
+  },
+  "identical_B": 10,
+  "tasks": {
+    "001": {
+      "A": {
+        "sha256": "b9f8d948b735522c7f1bfc067cfd4da4337dab648d46392e0253de9bd3be605a",
+        "total": 90.36,
+        "sem": 83.66,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "model": {
+        "sha256": "b24038cc4fdfed92252b68991aeb6de81cc01e3a2939a3d16af9959a94a3bfce",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "E2",
+              "F3"
+            ],
+            "route": "architectural",
+            "focus": [
+              "stairs",
+              "wall",
+              "single_leaf_door"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "H2",
+              "H3"
+            ],
+            "route": "architectural",
+            "focus": [
+              "stairs",
+              "wall",
+              "single_leaf_door"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "B2",
+              "C2",
+              "D2"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "B5",
+              "C5",
+              "D5",
+              "E5",
+              "F5",
+              "G5"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "E2",
+                  "F3"
+                ],
+                "box": [
+                  2060,
+                  333,
+                  3090,
+                  999
+                ],
+                "edits": {
+                  "stairs": 3,
+                  "wall": 1
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "H2",
+                  "H3"
+                ],
+                "box": [
+                  3605,
+                  333,
+                  4120,
+                  999
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "B2",
+                  "C2",
+                  "D2"
+                ],
+                "box": [
+                  515,
+                  333,
+                  2060,
+                  666
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "B5",
+                  "C5",
+                  "D5",
+                  "E5",
+                  "F5",
+                  "G5"
+                ],
+                "box": [
+                  515,
+                  1332,
+                  3605,
+                  1665
+                ],
+                "edits": {}
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 90.45,
+        "sem": 83.97,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "opposite": {
+        "sha256": "b9f8d948b735522c7f1bfc067cfd4da4337dab648d46392e0253de9bd3be605a",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "C4",
+              "D5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "stairs",
+              "wall",
+              "single_leaf_door"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "A4",
+              "A5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "stairs",
+              "wall",
+              "single_leaf_door"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "E5",
+              "G5"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "B2",
+              "G2"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "C4",
+                  "D5"
+                ],
+                "box": [
+                  1030,
+                  999,
+                  2060,
+                  1665
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "A4",
+                  "A5"
+                ],
+                "box": [
+                  0,
+                  999,
+                  515,
+                  1665
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "E5",
+                  "G5"
+                ],
+                "box": [
+                  2060,
+                  1332,
+                  3605,
+                  1665
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "B2",
+                  "G2"
+                ],
+                "box": [
+                  515,
+                  333,
+                  3605,
+                  666
+                ],
+                "edits": {}
+              }
+            ],
+            "active": "A"
+          }
+        ],
+        "total": 90.36,
+        "sem": 83.66,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "density": {
+        "sha256": "b24038cc4fdfed92252b68991aeb6de81cc01e3a2939a3d16af9959a94a3bfce",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "E2",
+              "F3"
+            ],
+            "route": "architectural",
+            "focus": [
+              "stairs",
+              "wall",
+              "single_leaf_door"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "B2",
+              "B3"
+            ],
+            "route": "architectural",
+            "focus": [
+              "stairs",
+              "wall",
+              "single_leaf_door"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "F4",
+              "H4"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "A4",
+              "F4"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "E2",
+                  "F3"
+                ],
+                "box": [
+                  2060,
+                  333,
+                  3090,
+                  999
+                ],
+                "edits": {
+                  "stairs": 3,
+                  "wall": 1
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "B2",
+                  "B3"
+                ],
+                "box": [
+                  515,
+                  333,
+                  1030,
+                  999
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "F4",
+                  "H4"
+                ],
+                "box": [
+                  2575,
+                  999,
+                  4120,
+                  1332
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "A4",
+                  "F4"
+                ],
+                "box": [
+                  0,
+                  999,
+                  3090,
+                  1332
+                ],
+                "edits": {}
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 90.45,
+        "sem": 83.97,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "same_as_recorded": true
+    },
+    "002": {
+      "A": {
+        "sha256": "3552cbddb2e8d9d65b28a92a8bdf7d7ed8a5611d99e48f8d4f6947d2aea0beee",
+        "total": 82.07,
+        "sem": 71.02,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "model": {
+        "sha256": "088e7af7b13035e37ce50b301a22edd616e4d1f93c31e7e7130e24d8b150854d",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "C2",
+              "D4"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "double_leaf_door",
+              "glass"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "E3",
+              "G5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "double_leaf_door",
+              "elevator"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "C2",
+              "H4"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          },
+          {
+            "tool": "stairs",
+            "cells": [
+              "D3",
+              "G4"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "C2",
+                  "D4"
+                ],
+                "box": [
+                  1030,
+                  405,
+                  2060,
+                  1619
+                ],
+                "edits": {
+                  "glass": 5,
+                  "wall": 9
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "E3",
+                  "G5"
+                ],
+                "box": [
+                  2060,
+                  809,
+                  3605,
+                  2023
+                ],
+                "edits": {
+                  "elevator": 6,
+                  "wall": 9
+                }
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "C2",
+                  "H4"
+                ],
+                "box": [
+                  1030,
+                  405,
+                  4120,
+                  1619
+                ],
+                "edits": {
+                  "wall": 2
+                }
+              },
+              {
+                "tool": "stairs",
+                "status": "computed",
+                "cells": [
+                  "D3",
+                  "G4"
+                ],
+                "box": [
+                  1545,
+                  809,
+                  3605,
+                  1619
+                ],
+                "edits": {}
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 81.89,
+        "sem": 70.42,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "opposite": {
+        "sha256": "c2b73d4b5d0c16d3dc5211e21f876cd7c1141e9470dbe954d5f105acb4857dba",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "E3",
+              "F5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "double_leaf_door",
+              "glass"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "B2",
+              "D4"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "double_leaf_door",
+              "elevator"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "A3",
+              "F5"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          },
+          {
+            "tool": "stairs",
+            "cells": [
+              "B3",
+              "E4"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "E3",
+                  "F5"
+                ],
+                "box": [
+                  2060,
+                  809,
+                  3090,
+                  2023
+                ],
+                "edits": {
+                  "glass": 2,
+                  "wall": 4
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "B2",
+                  "D4"
+                ],
+                "box": [
+                  515,
+                  405,
+                  2060,
+                  1619
+                ],
+                "edits": {
+                  "elevator": 3,
+                  "wall": 11
+                }
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "A3",
+                  "F5"
+                ],
+                "box": [
+                  0,
+                  809,
+                  3090,
+                  2023
+                ],
+                "edits": {
+                  "wall": 1
+                }
+              },
+              {
+                "tool": "stairs",
+                "status": "computed",
+                "cells": [
+                  "B3",
+                  "E4"
+                ],
+                "box": [
+                  515,
+                  809,
+                  2575,
+                  1619
+                ],
+                "edits": {}
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 82.12,
+        "sem": 71.19,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "density": {
+        "sha256": "b0baa21d696421a7df8c0c3dab6aaa683c673db3845ac51c282609f475883f27",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "F3",
+              "G5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "double_leaf_door",
+              "glass"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "C2",
+              "E4"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "double_leaf_door",
+              "elevator"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "C4",
+              "H6"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          },
+          {
+            "tool": "stairs",
+            "cells": [
+              "B1",
+              "E2"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "F3",
+                  "G5"
+                ],
+                "box": [
+                  2575,
+                  809,
+                  3605,
+                  2023
+                ],
+                "edits": {
+                  "glass": 5,
+                  "wall": 8
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "C2",
+                  "E4"
+                ],
+                "box": [
+                  1030,
+                  405,
+                  2575,
+                  1619
+                ],
+                "edits": {
+                  "elevator": 8,
+                  "wall": 10
+                }
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "C4",
+                  "H6"
+                ],
+                "box": [
+                  1030,
+                  1214,
+                  4120,
+                  2428
+                ],
+                "edits": {
+                  "wall": 1
+                }
+              },
+              {
+                "tool": "stairs",
+                "status": "computed",
+                "cells": [
+                  "B1",
+                  "E2"
+                ],
+                "box": [
+                  515,
+                  0,
+                  2575,
+                  809
+                ],
+                "edits": {}
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 81.97,
+        "sem": 70.67,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "same_as_recorded": true
+    },
+    "003": {
+      "A": {
+        "sha256": "c2b80a74441b991a94aac284bd2994537ff6ffe54e1e2af1c65d1e5bf02ce2aa",
+        "total": 89.2,
+        "sem": 80.3,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "model": {
+        "sha256": "9019ecfc8eacdeb0d839562ee6a92ca49f4d2191d6ffbdcb563c1eacd67f7229",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "B4",
+              "C5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "other_door"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "D4",
+              "E4",
+              "F4",
+              "G4",
+              "H4"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "D5",
+              "E5",
+              "F5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "double_leaf_door"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "H4",
+              "H5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "stairs",
+              "glass"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "B4",
+                  "C5"
+                ],
+                "box": [
+                  515,
+                  1488,
+                  1545,
+                  2481
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "D4",
+                  "E4",
+                  "F4",
+                  "G4",
+                  "H4"
+                ],
+                "box": [
+                  1545,
+                  1488,
+                  4120,
+                  1985
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "D5",
+                  "E5",
+                  "F5"
+                ],
+                "box": [
+                  1545,
+                  1985,
+                  3090,
+                  2481
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "H4",
+                  "H5"
+                ],
+                "box": [
+                  3605,
+                  1488,
+                  4120,
+                  2481
+                ],
+                "edits": {
+                  "glass": 1
+                }
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 89.16,
+        "sem": 80.19,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "opposite": {
+        "sha256": "c2b80a74441b991a94aac284bd2994537ff6ffe54e1e2af1c65d1e5bf02ce2aa",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "F2",
+              "G3"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "other_door"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "A3",
+              "E3"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "C2",
+              "E2"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "double_leaf_door"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "A2",
+              "A3"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "stairs",
+              "glass"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "F2",
+                  "G3"
+                ],
+                "box": [
+                  2575,
+                  496,
+                  3605,
+                  1488
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "A3",
+                  "E3"
+                ],
+                "box": [
+                  0,
+                  992,
+                  2575,
+                  1488
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "C2",
+                  "E2"
+                ],
+                "box": [
+                  1030,
+                  496,
+                  2575,
+                  992
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "A2",
+                  "A3"
+                ],
+                "box": [
+                  0,
+                  496,
+                  515,
+                  1488
+                ],
+                "edits": {}
+              }
+            ],
+            "active": "A"
+          }
+        ],
+        "total": 89.2,
+        "sem": 80.3,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "density": {
+        "sha256": "c2b80a74441b991a94aac284bd2994537ff6ffe54e1e2af1c65d1e5bf02ce2aa",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "D4",
+              "E5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "other_door"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "A2",
+              "E2"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "F4",
+              "H4"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "double_leaf_door"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "B4",
+              "B5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "stairs",
+              "glass"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "D4",
+                  "E5"
+                ],
+                "box": [
+                  1545,
+                  1488,
+                  2575,
+                  2481
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "A2",
+                  "E2"
+                ],
+                "box": [
+                  0,
+                  496,
+                  2575,
+                  992
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "F4",
+                  "H4"
+                ],
+                "box": [
+                  2575,
+                  1488,
+                  4120,
+                  1985
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "B4",
+                  "B5"
+                ],
+                "box": [
+                  515,
+                  1488,
+                  1030,
+                  2481
+                ],
+                "edits": {}
+              }
+            ],
+            "active": "A"
+          }
+        ],
+        "total": 89.2,
+        "sem": 80.3,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "same_as_recorded": true
+    },
+    "004": {
+      "A": {
+        "sha256": "9e6ef6f0d966eea3161bcba51b713a3d53fb1aa3e9dcd18d4f77fe7e0295cff9",
+        "total": 83.3,
+        "sem": 71.97,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "model": {
+        "sha256": "1826d86eeee732d37cd109cda14cf938a63f2fc4535de46d988f57c2317aa617",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "D1",
+              "D2",
+              "D3"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "double_leaf_door",
+              "stairs"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "E3",
+              "F3",
+              "G3",
+              "H3"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass",
+              "single_leaf_door"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "C4",
+              "D4",
+              "E4",
+              "F4"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "double_leaf_door",
+              "other_plumbing_fixture"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "G4",
+              "H4",
+              "G5",
+              "H5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass",
+              "single_leaf_door",
+              "other_plumbing_fixture"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "D1",
+                  "D2",
+                  "D3"
+                ],
+                "box": [
+                  1545,
+                  0,
+                  2060,
+                  1310
+                ],
+                "edits": {
+                  "single_leaf_door": 2,
+                  "stairs": 1,
+                  "wall": 1
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "E3",
+                  "F3",
+                  "G3",
+                  "H3"
+                ],
+                "box": [
+                  2060,
+                  874,
+                  4120,
+                  1310
+                ],
+                "edits": {
+                  "glass": 7,
+                  "wall": 1
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "C4",
+                  "D4",
+                  "E4",
+                  "F4"
+                ],
+                "box": [
+                  1030,
+                  1310,
+                  3090,
+                  1747
+                ],
+                "edits": {
+                  "wall": 4
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "G4",
+                  "H4",
+                  "G5",
+                  "H5"
+                ],
+                "box": [
+                  3090,
+                  1310,
+                  4120,
+                  2184
+                ],
+                "edits": {
+                  "glass": 6,
+                  "other_plumbing_fixture": 8,
+                  "wall": 4
+                }
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 83.23,
+        "sem": 71.74,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "opposite": {
+        "sha256": "3509c1e81fff47767bea465e39e09dad83d085306e610ccbea6303796dbc6f53",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "E4",
+              "E6"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "double_leaf_door",
+              "stairs"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "A4",
+              "D4"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass",
+              "single_leaf_door"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "C3",
+              "F3"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "double_leaf_door",
+              "other_plumbing_fixture"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "A2",
+              "B3"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass",
+              "single_leaf_door",
+              "other_plumbing_fixture"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "E4",
+                  "E6"
+                ],
+                "box": [
+                  2060,
+                  1310,
+                  2575,
+                  2621
+                ],
+                "edits": {
+                  "wall": 1
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "A4",
+                  "D4"
+                ],
+                "box": [
+                  0,
+                  1310,
+                  2060,
+                  1747
+                ],
+                "edits": {
+                  "glass": 2,
+                  "wall": 5
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "C3",
+                  "F3"
+                ],
+                "box": [
+                  1030,
+                  874,
+                  3090,
+                  1310
+                ],
+                "edits": {
+                  "single_leaf_door": 2,
+                  "wall": 3
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "A2",
+                  "B3"
+                ],
+                "box": [
+                  0,
+                  437,
+                  1030,
+                  1310
+                ],
+                "edits": {}
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 83.3,
+        "sem": 72.0,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "density": {
+        "sha256": "c58606f660e29560e1856b0bc0a4a8a3051549a3da47992cf3068e47ceec63eb",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "D1",
+              "D3"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "double_leaf_door",
+              "stairs"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "E4",
+              "H4"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass",
+              "single_leaf_door"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "E3",
+              "H3"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "double_leaf_door",
+              "other_plumbing_fixture"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "B3",
+              "C4"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass",
+              "single_leaf_door",
+              "other_plumbing_fixture"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "D1",
+                  "D3"
+                ],
+                "box": [
+                  1545,
+                  0,
+                  2060,
+                  1310
+                ],
+                "edits": {
+                  "single_leaf_door": 2,
+                  "stairs": 1,
+                  "wall": 1
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "E4",
+                  "H4"
+                ],
+                "box": [
+                  2060,
+                  1310,
+                  4120,
+                  1747
+                ],
+                "edits": {
+                  "glass": 4,
+                  "wall": 3
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "E3",
+                  "H3"
+                ],
+                "box": [
+                  2060,
+                  874,
+                  4120,
+                  1310
+                ],
+                "edits": {
+                  "wall": 1
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "B3",
+                  "C4"
+                ],
+                "box": [
+                  515,
+                  874,
+                  1545,
+                  1747
+                ],
+                "edits": {
+                  "wall": 4
+                }
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 83.29,
+        "sem": 71.95,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "same_as_recorded": true
+    },
+    "005": {
+      "A": {
+        "sha256": "b1349550e2b426cbfa17f37be65acd51d4f00468531c7760c7352f4752546df0",
+        "total": 79.97,
+        "sem": 62.69,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "model": {
+        "sha256": "29b0f394dec12907416baca7bf4eaadc6d59a22cc35ef2bee829d1d6b11ed375",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "E1",
+              "F2",
+              "G2",
+              "H2"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass",
+              "single_leaf_door",
+              "elevator"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "B3",
+              "C3",
+              "D3",
+              "B4",
+              "C4",
+              "D4"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass",
+              "single_leaf_door",
+              "bathtub"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "F3",
+              "G3",
+              "H3",
+              "F4",
+              "G4",
+              "H4"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass",
+              "single_leaf_door",
+              "bathtub"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "E2",
+              "F2",
+              "G2",
+              "H2"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "E1",
+                  "F2",
+                  "G2",
+                  "H2"
+                ],
+                "box": [
+                  2060,
+                  0,
+                  4120,
+                  736
+                ],
+                "edits": {
+                  "glass": 3,
+                  "wall": 27
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "B3",
+                  "C3",
+                  "D3",
+                  "B4",
+                  "C4",
+                  "D4"
+                ],
+                "box": [
+                  515,
+                  736,
+                  2060,
+                  1472
+                ],
+                "edits": {
+                  "bathtub": 1,
+                  "glass": 15,
+                  "wall": 44
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "F3",
+                  "G3",
+                  "H3",
+                  "F4",
+                  "G4",
+                  "H4"
+                ],
+                "box": [
+                  2575,
+                  736,
+                  4120,
+                  1472
+                ],
+                "edits": {
+                  "wall": 8
+                }
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "E2",
+                  "F2",
+                  "G2",
+                  "H2"
+                ],
+                "box": [
+                  2060,
+                  368,
+                  4120,
+                  736
+                ],
+                "edits": {}
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 79.98,
+        "sem": 62.75,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "opposite": {
+        "sha256": "3392148b9fc254df809f3e9b083ec97d98d52314d4af32ffa5a40d61eca8ae45",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "A5",
+              "D6"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass",
+              "single_leaf_door",
+              "elevator"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "E3",
+              "G4"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass",
+              "single_leaf_door",
+              "bathtub"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "A3",
+              "C4"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass",
+              "single_leaf_door",
+              "bathtub"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "A5",
+              "D5"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "A5",
+                  "D6"
+                ],
+                "box": [
+                  0,
+                  1472,
+                  2060,
+                  2208
+                ],
+                "edits": {
+                  "glass": 12,
+                  "wall": 5
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "E3",
+                  "G4"
+                ],
+                "box": [
+                  2060,
+                  736,
+                  3605,
+                  1472
+                ],
+                "edits": {
+                  "bathtub": 1,
+                  "glass": 5,
+                  "wall": 10
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "A3",
+                  "C4"
+                ],
+                "box": [
+                  0,
+                  736,
+                  1545,
+                  1472
+                ],
+                "edits": {
+                  "bathtub": 1,
+                  "glass": 2,
+                  "wall": 38
+                }
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "A5",
+                  "D5"
+                ],
+                "box": [
+                  0,
+                  1472,
+                  2060,
+                  1840
+                ],
+                "edits": {}
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 79.94,
+        "sem": 62.61,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "density": {
+        "sha256": "362428ba7f0c139029b4e4102a84e48d1d0a9a15cbdf72f829cfb3f1b0db52c6",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "D2",
+              "G3"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass",
+              "single_leaf_door",
+              "elevator"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "A3",
+              "C4"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass",
+              "single_leaf_door",
+              "bathtub"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "E1",
+              "G2"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass",
+              "single_leaf_door",
+              "bathtub"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "A5",
+              "D5"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "D2",
+                  "G3"
+                ],
+                "box": [
+                  1545,
+                  368,
+                  3605,
+                  1104
+                ],
+                "edits": {
+                  "glass": 12,
+                  "wall": 31
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "A3",
+                  "C4"
+                ],
+                "box": [
+                  0,
+                  736,
+                  1545,
+                  1472
+                ],
+                "edits": {
+                  "bathtub": 1,
+                  "glass": 2,
+                  "wall": 38
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "E1",
+                  "G2"
+                ],
+                "box": [
+                  2060,
+                  0,
+                  3605,
+                  736
+                ],
+                "edits": {
+                  "glass": 2,
+                  "wall": 2
+                }
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "A5",
+                  "D5"
+                ],
+                "box": [
+                  0,
+                  1472,
+                  2060,
+                  1840
+                ],
+                "edits": {}
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 80.01,
+        "sem": 62.83,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "same_as_recorded": true
+    },
+    "006": {
+      "A": {
+        "sha256": "6e91da6fa2879ecc81626cd698638c08ca066bd92752ed19a99c2e4eb642d210",
+        "total": 87.47,
+        "sem": 71.61,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "model": {
+        "sha256": "4b6d2f7f0bc91e2960a39f81f2d284fed062d03d74953bfe5f7feede0d052d61",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "B1",
+              "C2"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "other_door"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "F2",
+              "H3"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "D2",
+              "E3"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "stairs"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "B4",
+              "D5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "B1",
+                  "C2"
+                ],
+                "box": [
+                  515,
+                  0,
+                  1545,
+                  1349
+                ],
+                "edits": {
+                  "wall": 27
+                }
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "F2",
+                  "H3"
+                ],
+                "box": [
+                  2575,
+                  674,
+                  4120,
+                  2024
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "D2",
+                  "E3"
+                ],
+                "box": [
+                  1545,
+                  674,
+                  2575,
+                  2024
+                ],
+                "edits": {
+                  "wall": 4
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "B4",
+                  "D5"
+                ],
+                "box": [
+                  515,
+                  2024,
+                  2060,
+                  3372
+                ],
+                "edits": {
+                  "wall": 1
+                }
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 88.0,
+        "sem": 73.39,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "opposite": {
+        "sha256": "928601115c751bacf419a02d1be6629c52fd3f9af4e2de26f2905136c0c31bac",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "F5",
+              "G6"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "other_door"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "A4",
+              "C5"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "D4",
+              "E5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "stairs"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "E2",
+              "G3"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "F5",
+                  "G6"
+                ],
+                "box": [
+                  2575,
+                  2698,
+                  3605,
+                  4047
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "A4",
+                  "C5"
+                ],
+                "box": [
+                  0,
+                  2024,
+                  1545,
+                  3372
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "D4",
+                  "E5"
+                ],
+                "box": [
+                  1545,
+                  2024,
+                  2575,
+                  3372
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "E2",
+                  "G3"
+                ],
+                "box": [
+                  2060,
+                  674,
+                  3605,
+                  2024
+                ],
+                "edits": {
+                  "wall": 10
+                }
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 87.71,
+        "sem": 72.41,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "density": {
+        "sha256": "d2c72c486e7e4d3c0faec4aed3a62cd888a15c93c60e2614eb0f6624abd19da7",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "B1",
+              "C2"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "single_leaf_door",
+              "other_door"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "D2",
+              "F3"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "B4",
+              "C5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "stairs"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "F3",
+              "H4"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "B1",
+                  "C2"
+                ],
+                "box": [
+                  515,
+                  0,
+                  1545,
+                  1349
+                ],
+                "edits": {
+                  "wall": 27
+                }
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "D2",
+                  "F3"
+                ],
+                "box": [
+                  1545,
+                  674,
+                  3090,
+                  2024
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "B4",
+                  "C5"
+                ],
+                "box": [
+                  515,
+                  2024,
+                  1545,
+                  3372
+                ],
+                "edits": {
+                  "wall": 1
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "F3",
+                  "H4"
+                ],
+                "box": [
+                  2575,
+                  1349,
+                  4120,
+                  2698
+                ],
+                "edits": {
+                  "wall": 9
+                }
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 87.83,
+        "sem": 72.82,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "same_as_recorded": true
+    },
+    "007": {
+      "A": {
+        "sha256": "15f10e4a241685318ddba035707cf395825a287917b865cfc9dc35f9ac417523",
+        "total": 93.27,
+        "sem": 85.94,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "model": {
+        "sha256": "15f10e4a241685318ddba035707cf395825a287917b865cfc9dc35f9ac417523",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "D2",
+              "E2",
+              "D3",
+              "E3"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "elevator"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "B6",
+              "C6",
+              "F6",
+              "G6"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "stairs"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "A2",
+              "B2",
+              "C2",
+              "D2",
+              "E2",
+              "F2",
+              "G2",
+              "H2"
+            ],
+            "focus": [
+              "wall"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "rejected",
+                "cells": [
+                  "D2",
+                  "E2",
+                  "D3",
+                  "E3"
+                ],
+                "reason": "Room scan needs local room evidence on structural sheets"
+              },
+              {
+                "tool": "rescan",
+                "status": "rejected",
+                "cells": [
+                  "B6",
+                  "C6",
+                  "F6",
+                  "G6"
+                ],
+                "reason": "Room scan needs local room evidence on structural sheets"
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "A2",
+                  "B2",
+                  "C2",
+                  "D2",
+                  "E2",
+                  "F2",
+                  "G2",
+                  "H2"
+                ],
+                "box": [
+                  0,
+                  675,
+                  4120,
+                  1350
+                ],
+                "edits": {}
+              }
+            ],
+            "active": "A"
+          }
+        ],
+        "total": 93.27,
+        "sem": 85.94,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "opposite": {
+        "sha256": "15f10e4a241685318ddba035707cf395825a287917b865cfc9dc35f9ac417523",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "D4",
+              "E5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "elevator"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "B1",
+              "G1"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "stairs"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "A5",
+              "H5"
+            ],
+            "focus": [
+              "wall"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "rejected",
+                "cells": [
+                  "D4",
+                  "E5"
+                ],
+                "reason": "Room scan needs local room evidence on structural sheets"
+              },
+              {
+                "tool": "rescan",
+                "status": "rejected",
+                "cells": [
+                  "B1",
+                  "G1"
+                ],
+                "reason": "Room scan needs local room evidence on structural sheets"
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "A5",
+                  "H5"
+                ],
+                "box": [
+                  0,
+                  2699,
+                  4120,
+                  3374
+                ],
+                "edits": {}
+              }
+            ],
+            "active": "A"
+          }
+        ],
+        "total": 93.27,
+        "sem": 85.94,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "density": {
+        "sha256": "15f10e4a241685318ddba035707cf395825a287917b865cfc9dc35f9ac417523",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "B5",
+              "C6"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "elevator"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "B3",
+              "G3"
+            ],
+            "route": "architectural",
+            "focus": [
+              "wall",
+              "stairs"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "A2",
+              "H2"
+            ],
+            "focus": [
+              "wall"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "rejected",
+                "cells": [
+                  "B5",
+                  "C6"
+                ],
+                "reason": "Room scan needs local room evidence on structural sheets"
+              },
+              {
+                "tool": "rescan",
+                "status": "rejected",
+                "cells": [
+                  "B3",
+                  "G3"
+                ],
+                "reason": "Room scan needs local room evidence on structural sheets"
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "A2",
+                  "H2"
+                ],
+                "box": [
+                  0,
+                  675,
+                  4120,
+                  1350
+                ],
+                "edits": {}
+              }
+            ],
+            "active": "A"
+          }
+        ],
+        "total": 93.27,
+        "sem": 85.94,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "same_as_recorded": true
+    },
+    "008": {
+      "A": {
+        "sha256": "6d3f46d3263843c7486735b91c93f8b80285347daf071415351dd689b6e748ee",
+        "total": 94.54,
+        "sem": 91.8,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "model": {
+        "sha256": "9d2c0317142314718260c88fa78a1f729876c43a43f5459757945b94b22181b1",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "D2",
+              "F3"
+            ],
+            "route": "structural_beam_rebar",
+            "focus": [
+              "concrete_beam",
+              "rebar"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "D4",
+              "E5"
+            ],
+            "route": "structural_beam_rebar",
+            "focus": [
+              "concrete_beam",
+              "rebar"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "C2",
+              "H5"
+            ],
+            "focus": [
+              "concrete_beam"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "D2",
+                  "F3"
+                ],
+                "box": [
+                  1371,
+                  687,
+                  2741,
+                  2060
+                ],
+                "edits": {
+                  "concrete_beam": 1
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "D4",
+                  "E5"
+                ],
+                "box": [
+                  1371,
+                  2060,
+                  2284,
+                  3433
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "C2",
+                  "H5"
+                ],
+                "box": [
+                  914,
+                  687,
+                  3655,
+                  3433
+                ],
+                "edits": {
+                  "concrete_beam": 3
+                }
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 94.49,
+        "sem": 91.6,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "opposite": {
+        "sha256": "f9205825643a2c8a5440a12693ccfb9bba4c61782afa52ca9334350f63cd6377",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "C4",
+              "E5"
+            ],
+            "route": "structural_beam_rebar",
+            "focus": [
+              "concrete_beam",
+              "rebar"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "D2",
+              "E3"
+            ],
+            "route": "structural_beam_rebar",
+            "focus": [
+              "concrete_beam",
+              "rebar"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "A2",
+              "F5"
+            ],
+            "focus": [
+              "concrete_beam"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "C4",
+                  "E5"
+                ],
+                "box": [
+                  914,
+                  2060,
+                  2284,
+                  3433
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "D2",
+                  "E3"
+                ],
+                "box": [
+                  1371,
+                  687,
+                  2284,
+                  2060
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "A2",
+                  "F5"
+                ],
+                "box": [
+                  0,
+                  687,
+                  2741,
+                  3433
+                ],
+                "edits": {
+                  "concrete_beam": 3
+                }
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 94.5,
+        "sem": 91.65,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "density": {
+        "sha256": "9d2c0317142314718260c88fa78a1f729876c43a43f5459757945b94b22181b1",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "D2",
+              "F3"
+            ],
+            "route": "structural_beam_rebar",
+            "focus": [
+              "concrete_beam",
+              "rebar"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "C4",
+              "D5"
+            ],
+            "route": "structural_beam_rebar",
+            "focus": [
+              "concrete_beam",
+              "rebar"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "B1",
+              "G4"
+            ],
+            "focus": [
+              "concrete_beam"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "D2",
+                  "F3"
+                ],
+                "box": [
+                  1371,
+                  687,
+                  2741,
+                  2060
+                ],
+                "edits": {
+                  "concrete_beam": 1
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "C4",
+                  "D5"
+                ],
+                "box": [
+                  914,
+                  2060,
+                  1828,
+                  3433
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "B1",
+                  "G4"
+                ],
+                "box": [
+                  457,
+                  0,
+                  3198,
+                  2747
+                ],
+                "edits": {
+                  "concrete_beam": 3
+                }
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 94.49,
+        "sem": 91.6,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "same_as_recorded": true
+    },
+    "009": {
+      "A": {
+        "sha256": "7e1dd23300638bf5deb5a1c4b8ca936d3bcd3839a6fd7c14cb207707bf75a8a8",
+        "total": 80.57,
+        "sem": 66.85,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "model": {
+        "sha256": "6f4e052fa33c3f060bc7a3af03760ca9ffa422db3f342783b674f7e8234eac0d",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "D2",
+              "E4"
+            ],
+            "route": "architectural",
+            "focus": [
+              "elevator",
+              "wall",
+              "stairs"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "H2",
+              "H5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "elevator",
+              "wall",
+              "stairs"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "B2",
+              "C5"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "E2",
+              "F5"
+            ],
+            "route": "structural_steel",
+            "focus": [
+              "steel_beam",
+              "steel_column"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "rejected",
+                "cells": [
+                  "D2",
+                  "E4"
+                ],
+                "reason": "Room scan needs local room evidence on structural sheets"
+              },
+              {
+                "tool": "rescan",
+                "status": "rejected",
+                "cells": [
+                  "H2",
+                  "H5"
+                ],
+                "reason": "Room scan needs local room evidence on structural sheets"
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "B2",
+                  "C5"
+                ],
+                "box": [
+                  515,
+                  288,
+                  1545,
+                  1440
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "E2",
+                  "F5"
+                ],
+                "box": [
+                  2060,
+                  288,
+                  3090,
+                  1440
+                ],
+                "edits": {
+                  "steel_beam": 2
+                }
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 80.55,
+        "sem": 66.8,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "opposite": {
+        "sha256": "7e1dd23300638bf5deb5a1c4b8ca936d3bcd3839a6fd7c14cb207707bf75a8a8",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "D3",
+              "E5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "elevator",
+              "wall",
+              "stairs"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "A2",
+              "A5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "elevator",
+              "wall",
+              "stairs"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "F2",
+              "G5"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "C2",
+              "D5"
+            ],
+            "route": "structural_steel",
+            "focus": [
+              "steel_beam",
+              "steel_column"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "rejected",
+                "cells": [
+                  "D3",
+                  "E5"
+                ],
+                "reason": "Room scan needs local room evidence on structural sheets"
+              },
+              {
+                "tool": "rescan",
+                "status": "rejected",
+                "cells": [
+                  "A2",
+                  "A5"
+                ],
+                "reason": "Room scan needs local room evidence on structural sheets"
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "F2",
+                  "G5"
+                ],
+                "box": [
+                  2575,
+                  288,
+                  3605,
+                  1440
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "C2",
+                  "D5"
+                ],
+                "box": [
+                  1030,
+                  288,
+                  2060,
+                  1440
+                ],
+                "edits": {}
+              }
+            ],
+            "active": "A"
+          }
+        ],
+        "total": 80.57,
+        "sem": 66.85,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "density": {
+        "sha256": "2a345cb2a1b36a2c51c3d840d4f4fa83996b88c538cc58562ae739b62042aa0b",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "D3",
+              "E5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "elevator",
+              "wall",
+              "stairs"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "F2",
+              "F5"
+            ],
+            "route": "architectural",
+            "focus": [
+              "elevator",
+              "wall",
+              "stairs"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "A2",
+              "B5"
+            ],
+            "focus": [
+              "wall",
+              "glass"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "G2",
+              "H5"
+            ],
+            "route": "structural_steel",
+            "focus": [
+              "steel_beam",
+              "steel_column"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "rejected",
+                "cells": [
+                  "D3",
+                  "E5"
+                ],
+                "reason": "Room scan needs local room evidence on structural sheets"
+              },
+              {
+                "tool": "rescan",
+                "status": "rejected",
+                "cells": [
+                  "F2",
+                  "F5"
+                ],
+                "reason": "Room scan needs local room evidence on structural sheets"
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "A2",
+                  "B5"
+                ],
+                "box": [
+                  0,
+                  288,
+                  1030,
+                  1440
+                ],
+                "edits": {}
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "G2",
+                  "H5"
+                ],
+                "box": [
+                  3090,
+                  288,
+                  4120,
+                  1440
+                ],
+                "edits": {
+                  "steel_beam": 1
+                }
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 80.58,
+        "sem": 66.9,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "same_as_recorded": true
+    },
+    "010": {
+      "A": {
+        "sha256": "3e294675c00db48f5e974ef8cb244584a92ac42c3791677d08c02e84546e6c0f",
+        "total": 79.91,
+        "sem": 68.24,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "model": {
+        "sha256": "7da0e0681269d4dc089104db985198f15c79a23db25db845329c80775c07c959",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "E3",
+              "E4",
+              "E5",
+              "F5"
+            ],
+            "route": "structural_steel",
+            "focus": [
+              "steel_beam",
+              "concrete_beam",
+              "opening"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "C2",
+              "C3",
+              "C4",
+              "D4"
+            ],
+            "route": "structural_steel",
+            "focus": [
+              "steel_beam",
+              "concrete_beam",
+              "concrete_column"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "A2",
+              "B2",
+              "C2",
+              "D2"
+            ],
+            "focus": [
+              "concrete_beam",
+              "steel_beam"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "B4",
+              "B5",
+              "C5",
+              "D5"
+            ],
+            "route": "structural_steel",
+            "focus": [
+              "steel_beam",
+              "opening",
+              "concrete_beam"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "E3",
+                  "E4",
+                  "E5",
+                  "F5"
+                ],
+                "box": [
+                  2060,
+                  731,
+                  3090,
+                  1827
+                ],
+                "edits": {
+                  "concrete_beam": 2,
+                  "opening": 7
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "C2",
+                  "C3",
+                  "C4",
+                  "D4"
+                ],
+                "box": [
+                  1030,
+                  365,
+                  2060,
+                  1461
+                ],
+                "edits": {
+                  "concrete_beam": 1,
+                  "concrete_column": 2
+                }
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "A2",
+                  "B2",
+                  "C2",
+                  "D2"
+                ],
+                "box": [
+                  0,
+                  365,
+                  2060,
+                  731
+                ],
+                "edits": {
+                  "concrete_beam": 1
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "B4",
+                  "B5",
+                  "C5",
+                  "D5"
+                ],
+                "box": [
+                  515,
+                  1096,
+                  2060,
+                  1827
+                ],
+                "edits": {
+                  "concrete_beam": 4,
+                  "opening": 3
+                }
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 79.91,
+        "sem": 68.24,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "opposite": {
+        "sha256": "a95821cd881a5dd67e85c159f0d9a8125a4b642cc0d52f37d50f3e63eb4a78a5",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "C2",
+              "D4"
+            ],
+            "route": "structural_steel",
+            "focus": [
+              "steel_beam",
+              "concrete_beam",
+              "opening"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "E3",
+              "F5"
+            ],
+            "route": "structural_steel",
+            "focus": [
+              "steel_beam",
+              "concrete_beam",
+              "concrete_column"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "E5",
+              "H5"
+            ],
+            "focus": [
+              "concrete_beam",
+              "steel_beam"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "E2",
+              "G3"
+            ],
+            "route": "structural_steel",
+            "focus": [
+              "steel_beam",
+              "opening",
+              "concrete_beam"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "C2",
+                  "D4"
+                ],
+                "box": [
+                  1030,
+                  365,
+                  2060,
+                  1461
+                ],
+                "edits": {
+                  "concrete_beam": 1
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "E3",
+                  "F5"
+                ],
+                "box": [
+                  2060,
+                  731,
+                  3090,
+                  1827
+                ],
+                "edits": {
+                  "concrete_beam": 2
+                }
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "E5",
+                  "H5"
+                ],
+                "box": [
+                  2060,
+                  1461,
+                  4120,
+                  1827
+                ],
+                "edits": {
+                  "concrete_beam": 1
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "E2",
+                  "G3"
+                ],
+                "box": [
+                  2060,
+                  365,
+                  3605,
+                  1096
+                ],
+                "edits": {
+                  "concrete_beam": 4,
+                  "opening": 8
+                }
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 79.91,
+        "sem": 68.26,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "density": {
+        "sha256": "70c990b8b64a0e6f72ce0a7dde2eb872800f6e71659e08aa43ae367788538263",
+        "actions": [
+          {
+            "tool": "rescan",
+            "cells": [
+              "D3",
+              "E5"
+            ],
+            "route": "structural_steel",
+            "focus": [
+              "steel_beam",
+              "concrete_beam",
+              "opening"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "B3",
+              "C5"
+            ],
+            "route": "structural_steel",
+            "focus": [
+              "steel_beam",
+              "concrete_beam",
+              "concrete_column"
+            ]
+          },
+          {
+            "tool": "extend",
+            "cells": [
+              "A2",
+              "D2"
+            ],
+            "focus": [
+              "concrete_beam",
+              "steel_beam"
+            ]
+          },
+          {
+            "tool": "rescan",
+            "cells": [
+              "E2",
+              "G3"
+            ],
+            "route": "structural_steel",
+            "focus": [
+              "steel_beam",
+              "opening",
+              "concrete_beam"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "step": "B",
+            "base": "A",
+            "tools": [
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "D3",
+                  "E5"
+                ],
+                "box": [
+                  1545,
+                  731,
+                  2575,
+                  1827
+                ],
+                "edits": {
+                  "concrete_beam": 2,
+                  "opening": 7
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "B3",
+                  "C5"
+                ],
+                "box": [
+                  515,
+                  731,
+                  1545,
+                  1827
+                ],
+                "edits": {
+                  "concrete_beam": 3,
+                  "concrete_column": 3
+                }
+              },
+              {
+                "tool": "extend",
+                "status": "computed",
+                "cells": [
+                  "A2",
+                  "D2"
+                ],
+                "box": [
+                  0,
+                  365,
+                  2060,
+                  731
+                ],
+                "edits": {
+                  "concrete_beam": 1
+                }
+              },
+              {
+                "tool": "rescan",
+                "status": "computed",
+                "cells": [
+                  "E2",
+                  "G3"
+                ],
+                "box": [
+                  2060,
+                  365,
+                  3605,
+                  1096
+                ],
+                "edits": {
+                  "concrete_beam": 3,
+                  "opening": 3
+                }
+              }
+            ],
+            "verified": true,
+            "active": "B"
+          }
+        ],
+        "total": 79.91,
+        "sem": 68.24,
+        "strict_valid": 1,
+        "fp": []
+      },
+      "same_as_recorded": true
+    }
+  },
+  "cpu": true
+}

@@ -1,0 +1,2392 @@
+{
+  "tasks": {
+    "001": {
+      "baseline": {
+        "sha256": "b9f8d948b735522c7f1bfc067cfd4da4337dab648d46392e0253de9bd3be605a",
+        "updates": {},
+        "total": 90.36,
+        "prim": 88.44,
+        "sem": 83.66,
+        "rend": 99.96,
+        "text": 98.89,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9712,
+          "single_leaf_door": 0.8019,
+          "double_leaf_door": 0.9262,
+          "stairs": 0.7387,
+          "glass": 0.7028,
+          "wall": 0.7155,
+          "concrete_column": 1.0
+        }
+      },
+      "suppress": {
+        "sha256": "b9f8d948b735522c7f1bfc067cfd4da4337dab648d46392e0253de9bd3be605a",
+        "updates": {},
+        "total": 90.36,
+        "prim": 88.44,
+        "sem": 83.66,
+        "rend": 99.96,
+        "text": 98.89,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9712,
+          "single_leaf_door": 0.8019,
+          "double_leaf_door": 0.9262,
+          "stairs": 0.7387,
+          "glass": 0.7028,
+          "wall": 0.7155,
+          "concrete_column": 1.0
+        }
+      },
+      "walls": {
+        "sha256": "b9f8d948b735522c7f1bfc067cfd4da4337dab648d46392e0253de9bd3be605a",
+        "updates": {},
+        "total": 90.36,
+        "prim": 88.44,
+        "sem": 83.66,
+        "rend": 99.96,
+        "text": 98.89,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9712,
+          "single_leaf_door": 0.8019,
+          "double_leaf_door": 0.9262,
+          "stairs": 0.7387,
+          "glass": 0.7028,
+          "wall": 0.7155,
+          "concrete_column": 1.0
+        }
+      },
+      "rules": {
+        "sha256": "b9f8d948b735522c7f1bfc067cfd4da4337dab648d46392e0253de9bd3be605a",
+        "updates": {},
+        "total": 90.36,
+        "prim": 88.44,
+        "sem": 83.66,
+        "rend": 99.96,
+        "text": 98.89,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9712,
+          "single_leaf_door": 0.8019,
+          "double_leaf_door": 0.9262,
+          "stairs": 0.7387,
+          "glass": 0.7028,
+          "wall": 0.7155,
+          "concrete_column": 1.0
+        }
+      },
+      "model": {
+        "sha256": "b9f8d948b735522c7f1bfc067cfd4da4337dab648d46392e0253de9bd3be605a",
+        "updates": {},
+        "total": 90.36,
+        "prim": 88.44,
+        "sem": 83.66,
+        "rend": 99.96,
+        "text": 98.89,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9712,
+          "single_leaf_door": 0.8019,
+          "double_leaf_door": 0.9262,
+          "stairs": 0.7387,
+          "glass": 0.7028,
+          "wall": 0.7155,
+          "concrete_column": 1.0
+        }
+      },
+      "full_baseline": {
+        "sha256": "b9f8d948b735522c7f1bfc067cfd4da4337dab648d46392e0253de9bd3be605a",
+        "updates": {},
+        "total": 90.36,
+        "prim": 88.44,
+        "sem": 83.66,
+        "rend": 99.96,
+        "text": 98.89,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9712,
+          "single_leaf_door": 0.8019,
+          "double_leaf_door": 0.9262,
+          "stairs": 0.7387,
+          "glass": 0.7028,
+          "wall": 0.7155,
+          "concrete_column": 1.0
+        }
+      },
+      "full_suppress": {
+        "sha256": "b9f8d948b735522c7f1bfc067cfd4da4337dab648d46392e0253de9bd3be605a",
+        "updates": {},
+        "total": 90.36,
+        "prim": 88.44,
+        "sem": 83.66,
+        "rend": 99.96,
+        "text": 98.89,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9712,
+          "single_leaf_door": 0.8019,
+          "double_leaf_door": 0.9262,
+          "stairs": 0.7387,
+          "glass": 0.7028,
+          "wall": 0.7155,
+          "concrete_column": 1.0
+        }
+      },
+      "full_walls": {
+        "sha256": "b9f8d948b735522c7f1bfc067cfd4da4337dab648d46392e0253de9bd3be605a",
+        "updates": {},
+        "total": 90.36,
+        "prim": 88.44,
+        "sem": 83.66,
+        "rend": 99.96,
+        "text": 98.89,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9712,
+          "single_leaf_door": 0.8019,
+          "double_leaf_door": 0.9262,
+          "stairs": 0.7387,
+          "glass": 0.7028,
+          "wall": 0.7155,
+          "concrete_column": 1.0
+        }
+      },
+      "full_rules": {
+        "sha256": "b9f8d948b735522c7f1bfc067cfd4da4337dab648d46392e0253de9bd3be605a",
+        "updates": {},
+        "total": 90.36,
+        "prim": 88.44,
+        "sem": 83.66,
+        "rend": 99.96,
+        "text": 98.89,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9712,
+          "single_leaf_door": 0.8019,
+          "double_leaf_door": 0.9262,
+          "stairs": 0.7387,
+          "glass": 0.7028,
+          "wall": 0.7155,
+          "concrete_column": 1.0
+        }
+      },
+      "full_model": {
+        "sha256": "b9f8d948b735522c7f1bfc067cfd4da4337dab648d46392e0253de9bd3be605a",
+        "updates": {},
+        "total": 90.36,
+        "prim": 88.44,
+        "sem": 83.66,
+        "rend": 99.96,
+        "text": 98.89,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9712,
+          "single_leaf_door": 0.8019,
+          "double_leaf_door": 0.9262,
+          "stairs": 0.7387,
+          "glass": 0.7028,
+          "wall": 0.7155,
+          "concrete_column": 1.0
+        }
+      }
+    },
+    "002": {
+      "baseline": {
+        "sha256": "ae12a52fe725efa117cd67ac908142dcb5b177ce32082b3f893f0ed4e02359cb",
+        "updates": {},
+        "total": 83.33,
+        "prim": 79.28,
+        "sem": 73.23,
+        "rend": 99.78,
+        "text": 96.87,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8704,
+          "single_leaf_door": 0.939,
+          "double_leaf_door": 0.9574,
+          "elevator": 0.7041,
+          "stairs": 0.6107,
+          "opening": 0.7192,
+          "glass": 0.4918,
+          "wall": 0.5658
+        }
+      },
+      "suppress": {
+        "sha256": "5a3a869766ae2fde4b6057467f650545040b9775b6dab56bb16e271ab6a37077",
+        "updates": {
+          "annotation": 37
+        },
+        "total": 83.77,
+        "prim": 79.28,
+        "sem": 74.71,
+        "rend": 99.78,
+        "text": 96.87,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8704,
+          "single_leaf_door": 0.939,
+          "double_leaf_door": 0.9574,
+          "elevator": 0.8228,
+          "stairs": 0.6107,
+          "opening": 0.7192,
+          "glass": 0.4918,
+          "wall": 0.5658
+        }
+      },
+      "walls": {
+        "sha256": "0113c417f7d57723169b55d5bc07db8586138be489067987a8b250c3cb651a53",
+        "updates": {
+          "wall": 37
+        },
+        "total": 83.86,
+        "prim": 79.28,
+        "sem": 75.0,
+        "rend": 99.78,
+        "text": 96.87,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8704,
+          "single_leaf_door": 0.939,
+          "double_leaf_door": 0.9574,
+          "elevator": 0.8228,
+          "stairs": 0.6107,
+          "opening": 0.7192,
+          "glass": 0.4918,
+          "wall": 0.5886
+        }
+      },
+      "rules": {
+        "sha256": "8ba4a5fb03e6116bc88dd79ecdcc4264c466783d64d83fb7e05fa98d1f37ca51",
+        "updates": {
+          "wall": 35,
+          "stairs": 2
+        },
+        "total": 83.9,
+        "prim": 79.28,
+        "sem": 75.13,
+        "rend": 99.78,
+        "text": 96.87,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8704,
+          "single_leaf_door": 0.939,
+          "double_leaf_door": 0.9574,
+          "elevator": 0.8228,
+          "stairs": 0.6204,
+          "opening": 0.7192,
+          "glass": 0.4918,
+          "wall": 0.5897
+        }
+      },
+      "model": {
+        "sha256": "0a6bee6ea39d4496c67ce629f4bb41ac744568da9f0c1813b90f0742b9bc2b2d",
+        "updates": {
+          "wall": 14,
+          "stairs": 2
+        },
+        "total": 83.58,
+        "prim": 79.28,
+        "sem": 74.06,
+        "rend": 99.78,
+        "text": 96.87,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8704,
+          "single_leaf_door": 0.939,
+          "double_leaf_door": 0.9574,
+          "elevator": 0.7474,
+          "stairs": 0.6204,
+          "opening": 0.7192,
+          "glass": 0.4918,
+          "wall": 0.5795
+        }
+      },
+      "full_baseline": {
+        "sha256": "0a3153979eddfcc1ebe2aee3628154ebeadfc70fd92caf2682f9b97c6aea4dad",
+        "updates": {},
+        "total": 83.39,
+        "prim": 79.28,
+        "sem": 73.45,
+        "rend": 99.78,
+        "text": 96.87,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8704,
+          "single_leaf_door": 0.9564,
+          "double_leaf_door": 0.9574,
+          "elevator": 0.7041,
+          "stairs": 0.6107,
+          "opening": 0.7192,
+          "glass": 0.4918,
+          "wall": 0.5658
+        }
+      },
+      "full_suppress": {
+        "sha256": "cf873bcf4b0a473389a461da96e61e73c00d0e342e1962bc6e4dc4f1e3892935",
+        "updates": {
+          "annotation": 37
+        },
+        "total": 83.84,
+        "prim": 79.28,
+        "sem": 74.93,
+        "rend": 99.78,
+        "text": 96.87,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8704,
+          "single_leaf_door": 0.9564,
+          "double_leaf_door": 0.9574,
+          "elevator": 0.8228,
+          "stairs": 0.6107,
+          "opening": 0.7192,
+          "glass": 0.4918,
+          "wall": 0.5658
+        }
+      },
+      "full_walls": {
+        "sha256": "9cb90e11d1d72242fa299df6b635277dd62205c7d6880e0352b632d225111d5c",
+        "updates": {
+          "wall": 37
+        },
+        "total": 83.92,
+        "prim": 79.28,
+        "sem": 75.22,
+        "rend": 99.78,
+        "text": 96.87,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8704,
+          "single_leaf_door": 0.9564,
+          "double_leaf_door": 0.9574,
+          "elevator": 0.8228,
+          "stairs": 0.6107,
+          "opening": 0.7192,
+          "glass": 0.4918,
+          "wall": 0.5886
+        }
+      },
+      "full_rules": {
+        "sha256": "18c861d8a3bd55b88b687cc011562867ad57d38ce05a8ab19c08672de963e9ed",
+        "updates": {
+          "wall": 35,
+          "stairs": 2
+        },
+        "total": 83.96,
+        "prim": 79.28,
+        "sem": 75.35,
+        "rend": 99.78,
+        "text": 96.87,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8704,
+          "single_leaf_door": 0.9564,
+          "double_leaf_door": 0.9574,
+          "elevator": 0.8228,
+          "stairs": 0.6204,
+          "opening": 0.7192,
+          "glass": 0.4918,
+          "wall": 0.5897
+        }
+      },
+      "full_model": {
+        "sha256": "1da1b4b18125499e386d3d37c977f65f7cd7fab5dbe49392cd0f017c1f3125e8",
+        "updates": {
+          "wall": 14,
+          "stairs": 2
+        },
+        "total": 83.64,
+        "prim": 79.28,
+        "sem": 74.28,
+        "rend": 99.78,
+        "text": 96.87,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8704,
+          "single_leaf_door": 0.9564,
+          "double_leaf_door": 0.9574,
+          "elevator": 0.7474,
+          "stairs": 0.6204,
+          "opening": 0.7192,
+          "glass": 0.4918,
+          "wall": 0.5795
+        }
+      }
+    },
+    "003": {
+      "baseline": {
+        "sha256": "5076e5cd51ccc00af1065a45cc35366ed9c35601ae05cb0cb79e25c05e6b5484",
+        "updates": {},
+        "total": 90.8,
+        "prim": 90.63,
+        "sem": 83.67,
+        "rend": 99.93,
+        "text": 94.62,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9475,
+          "single_leaf_door": 0.9859,
+          "double_leaf_door": 0.7463,
+          "elevator": 0.9059,
+          "stairs": 0.7915,
+          "glass": 0.7254,
+          "wall": 0.7542
+        }
+      },
+      "suppress": {
+        "sha256": "5076e5cd51ccc00af1065a45cc35366ed9c35601ae05cb0cb79e25c05e6b5484",
+        "updates": {},
+        "total": 90.8,
+        "prim": 90.63,
+        "sem": 83.67,
+        "rend": 99.93,
+        "text": 94.62,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9475,
+          "single_leaf_door": 0.9859,
+          "double_leaf_door": 0.7463,
+          "elevator": 0.9059,
+          "stairs": 0.7915,
+          "glass": 0.7254,
+          "wall": 0.7542
+        }
+      },
+      "walls": {
+        "sha256": "5076e5cd51ccc00af1065a45cc35366ed9c35601ae05cb0cb79e25c05e6b5484",
+        "updates": {},
+        "total": 90.8,
+        "prim": 90.63,
+        "sem": 83.67,
+        "rend": 99.93,
+        "text": 94.62,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9475,
+          "single_leaf_door": 0.9859,
+          "double_leaf_door": 0.7463,
+          "elevator": 0.9059,
+          "stairs": 0.7915,
+          "glass": 0.7254,
+          "wall": 0.7542
+        }
+      },
+      "rules": {
+        "sha256": "5076e5cd51ccc00af1065a45cc35366ed9c35601ae05cb0cb79e25c05e6b5484",
+        "updates": {},
+        "total": 90.8,
+        "prim": 90.63,
+        "sem": 83.67,
+        "rend": 99.93,
+        "text": 94.62,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9475,
+          "single_leaf_door": 0.9859,
+          "double_leaf_door": 0.7463,
+          "elevator": 0.9059,
+          "stairs": 0.7915,
+          "glass": 0.7254,
+          "wall": 0.7542
+        }
+      },
+      "model": {
+        "sha256": "5076e5cd51ccc00af1065a45cc35366ed9c35601ae05cb0cb79e25c05e6b5484",
+        "updates": {},
+        "total": 90.8,
+        "prim": 90.63,
+        "sem": 83.67,
+        "rend": 99.93,
+        "text": 94.62,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9475,
+          "single_leaf_door": 0.9859,
+          "double_leaf_door": 0.7463,
+          "elevator": 0.9059,
+          "stairs": 0.7915,
+          "glass": 0.7254,
+          "wall": 0.7542
+        }
+      },
+      "full_baseline": {
+        "sha256": "5076e5cd51ccc00af1065a45cc35366ed9c35601ae05cb0cb79e25c05e6b5484",
+        "updates": {},
+        "total": 90.8,
+        "prim": 90.63,
+        "sem": 83.67,
+        "rend": 99.93,
+        "text": 94.62,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9475,
+          "single_leaf_door": 0.9859,
+          "double_leaf_door": 0.7463,
+          "elevator": 0.9059,
+          "stairs": 0.7915,
+          "glass": 0.7254,
+          "wall": 0.7542
+        }
+      },
+      "full_suppress": {
+        "sha256": "5076e5cd51ccc00af1065a45cc35366ed9c35601ae05cb0cb79e25c05e6b5484",
+        "updates": {},
+        "total": 90.8,
+        "prim": 90.63,
+        "sem": 83.67,
+        "rend": 99.93,
+        "text": 94.62,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9475,
+          "single_leaf_door": 0.9859,
+          "double_leaf_door": 0.7463,
+          "elevator": 0.9059,
+          "stairs": 0.7915,
+          "glass": 0.7254,
+          "wall": 0.7542
+        }
+      },
+      "full_walls": {
+        "sha256": "5076e5cd51ccc00af1065a45cc35366ed9c35601ae05cb0cb79e25c05e6b5484",
+        "updates": {},
+        "total": 90.8,
+        "prim": 90.63,
+        "sem": 83.67,
+        "rend": 99.93,
+        "text": 94.62,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9475,
+          "single_leaf_door": 0.9859,
+          "double_leaf_door": 0.7463,
+          "elevator": 0.9059,
+          "stairs": 0.7915,
+          "glass": 0.7254,
+          "wall": 0.7542
+        }
+      },
+      "full_rules": {
+        "sha256": "5076e5cd51ccc00af1065a45cc35366ed9c35601ae05cb0cb79e25c05e6b5484",
+        "updates": {},
+        "total": 90.8,
+        "prim": 90.63,
+        "sem": 83.67,
+        "rend": 99.93,
+        "text": 94.62,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9475,
+          "single_leaf_door": 0.9859,
+          "double_leaf_door": 0.7463,
+          "elevator": 0.9059,
+          "stairs": 0.7915,
+          "glass": 0.7254,
+          "wall": 0.7542
+        }
+      },
+      "full_model": {
+        "sha256": "5076e5cd51ccc00af1065a45cc35366ed9c35601ae05cb0cb79e25c05e6b5484",
+        "updates": {},
+        "total": 90.8,
+        "prim": 90.63,
+        "sem": 83.67,
+        "rend": 99.93,
+        "text": 94.62,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9475,
+          "single_leaf_door": 0.9859,
+          "double_leaf_door": 0.7463,
+          "elevator": 0.9059,
+          "stairs": 0.7915,
+          "glass": 0.7254,
+          "wall": 0.7542
+        }
+      }
+    },
+    "004": {
+      "baseline": {
+        "sha256": "f75cfd0fb1db68920c3ba9d6a7d3b9b9773fa8d75ad4d8fac997a96269d756c5",
+        "updates": {},
+        "total": 83.76,
+        "prim": 80.03,
+        "sem": 73.48,
+        "rend": 99.86,
+        "text": 97.28,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8589,
+          "single_leaf_door": 0.8641,
+          "double_leaf_door": 0.8099,
+          "elevator": 0.9772,
+          "stairs": 0.6263,
+          "sink": 0.9326,
+          "urinal": 0.4129,
+          "squat_toilet": 0.8133,
+          "other_plumbing_fixture": 0.5312,
+          "table": 0.7399,
+          "sofa": 0.5941,
+          "opening": 0.7062,
+          "glass": 0.5984,
+          "wall": 0.5574,
+          "concrete_column": 1.0
+        }
+      },
+      "suppress": {
+        "sha256": "f75cfd0fb1db68920c3ba9d6a7d3b9b9773fa8d75ad4d8fac997a96269d756c5",
+        "updates": {},
+        "total": 83.76,
+        "prim": 80.03,
+        "sem": 73.48,
+        "rend": 99.86,
+        "text": 97.28,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8589,
+          "single_leaf_door": 0.8641,
+          "double_leaf_door": 0.8099,
+          "elevator": 0.9772,
+          "stairs": 0.6263,
+          "sink": 0.9326,
+          "urinal": 0.4129,
+          "squat_toilet": 0.8133,
+          "other_plumbing_fixture": 0.5312,
+          "table": 0.7399,
+          "sofa": 0.5941,
+          "opening": 0.7062,
+          "glass": 0.5984,
+          "wall": 0.5574,
+          "concrete_column": 1.0
+        }
+      },
+      "walls": {
+        "sha256": "f75cfd0fb1db68920c3ba9d6a7d3b9b9773fa8d75ad4d8fac997a96269d756c5",
+        "updates": {},
+        "total": 83.76,
+        "prim": 80.03,
+        "sem": 73.48,
+        "rend": 99.86,
+        "text": 97.28,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8589,
+          "single_leaf_door": 0.8641,
+          "double_leaf_door": 0.8099,
+          "elevator": 0.9772,
+          "stairs": 0.6263,
+          "sink": 0.9326,
+          "urinal": 0.4129,
+          "squat_toilet": 0.8133,
+          "other_plumbing_fixture": 0.5312,
+          "table": 0.7399,
+          "sofa": 0.5941,
+          "opening": 0.7062,
+          "glass": 0.5984,
+          "wall": 0.5574,
+          "concrete_column": 1.0
+        }
+      },
+      "rules": {
+        "sha256": "f75cfd0fb1db68920c3ba9d6a7d3b9b9773fa8d75ad4d8fac997a96269d756c5",
+        "updates": {},
+        "total": 83.76,
+        "prim": 80.03,
+        "sem": 73.48,
+        "rend": 99.86,
+        "text": 97.28,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8589,
+          "single_leaf_door": 0.8641,
+          "double_leaf_door": 0.8099,
+          "elevator": 0.9772,
+          "stairs": 0.6263,
+          "sink": 0.9326,
+          "urinal": 0.4129,
+          "squat_toilet": 0.8133,
+          "other_plumbing_fixture": 0.5312,
+          "table": 0.7399,
+          "sofa": 0.5941,
+          "opening": 0.7062,
+          "glass": 0.5984,
+          "wall": 0.5574,
+          "concrete_column": 1.0
+        }
+      },
+      "model": {
+        "sha256": "f75cfd0fb1db68920c3ba9d6a7d3b9b9773fa8d75ad4d8fac997a96269d756c5",
+        "updates": {},
+        "total": 83.76,
+        "prim": 80.03,
+        "sem": 73.48,
+        "rend": 99.86,
+        "text": 97.28,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8589,
+          "single_leaf_door": 0.8641,
+          "double_leaf_door": 0.8099,
+          "elevator": 0.9772,
+          "stairs": 0.6263,
+          "sink": 0.9326,
+          "urinal": 0.4129,
+          "squat_toilet": 0.8133,
+          "other_plumbing_fixture": 0.5312,
+          "table": 0.7399,
+          "sofa": 0.5941,
+          "opening": 0.7062,
+          "glass": 0.5984,
+          "wall": 0.5574,
+          "concrete_column": 1.0
+        }
+      },
+      "full_baseline": {
+        "sha256": "987dc617021ceb5a5f0104a7e22131ceefbe80a48111bbdd3a7b38f9b890d76c",
+        "updates": {},
+        "total": 83.44,
+        "prim": 80.05,
+        "sem": 72.22,
+        "rend": 99.86,
+        "text": 97.87,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8589,
+          "single_leaf_door": 0.8641,
+          "double_leaf_door": 0.8099,
+          "elevator": 0.9772,
+          "stairs": 0.6358,
+          "sink": 0.9326,
+          "urinal": 0.4129,
+          "squat_toilet": 0.8133,
+          "other_plumbing_fixture": 0.5312,
+          "table": 0.5472,
+          "sofa": 0.5941,
+          "opening": 0.7062,
+          "glass": 0.5984,
+          "wall": 0.5511,
+          "concrete_column": 1.0
+        }
+      },
+      "full_suppress": {
+        "sha256": "987dc617021ceb5a5f0104a7e22131ceefbe80a48111bbdd3a7b38f9b890d76c",
+        "updates": {},
+        "total": 83.44,
+        "prim": 80.05,
+        "sem": 72.22,
+        "rend": 99.86,
+        "text": 97.87,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8589,
+          "single_leaf_door": 0.8641,
+          "double_leaf_door": 0.8099,
+          "elevator": 0.9772,
+          "stairs": 0.6358,
+          "sink": 0.9326,
+          "urinal": 0.4129,
+          "squat_toilet": 0.8133,
+          "other_plumbing_fixture": 0.5312,
+          "table": 0.5472,
+          "sofa": 0.5941,
+          "opening": 0.7062,
+          "glass": 0.5984,
+          "wall": 0.5511,
+          "concrete_column": 1.0
+        }
+      },
+      "full_walls": {
+        "sha256": "987dc617021ceb5a5f0104a7e22131ceefbe80a48111bbdd3a7b38f9b890d76c",
+        "updates": {},
+        "total": 83.44,
+        "prim": 80.05,
+        "sem": 72.22,
+        "rend": 99.86,
+        "text": 97.87,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8589,
+          "single_leaf_door": 0.8641,
+          "double_leaf_door": 0.8099,
+          "elevator": 0.9772,
+          "stairs": 0.6358,
+          "sink": 0.9326,
+          "urinal": 0.4129,
+          "squat_toilet": 0.8133,
+          "other_plumbing_fixture": 0.5312,
+          "table": 0.5472,
+          "sofa": 0.5941,
+          "opening": 0.7062,
+          "glass": 0.5984,
+          "wall": 0.5511,
+          "concrete_column": 1.0
+        }
+      },
+      "full_rules": {
+        "sha256": "987dc617021ceb5a5f0104a7e22131ceefbe80a48111bbdd3a7b38f9b890d76c",
+        "updates": {},
+        "total": 83.44,
+        "prim": 80.05,
+        "sem": 72.22,
+        "rend": 99.86,
+        "text": 97.87,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8589,
+          "single_leaf_door": 0.8641,
+          "double_leaf_door": 0.8099,
+          "elevator": 0.9772,
+          "stairs": 0.6358,
+          "sink": 0.9326,
+          "urinal": 0.4129,
+          "squat_toilet": 0.8133,
+          "other_plumbing_fixture": 0.5312,
+          "table": 0.5472,
+          "sofa": 0.5941,
+          "opening": 0.7062,
+          "glass": 0.5984,
+          "wall": 0.5511,
+          "concrete_column": 1.0
+        }
+      },
+      "full_model": {
+        "sha256": "987dc617021ceb5a5f0104a7e22131ceefbe80a48111bbdd3a7b38f9b890d76c",
+        "updates": {},
+        "total": 83.44,
+        "prim": 80.05,
+        "sem": 72.22,
+        "rend": 99.86,
+        "text": 97.87,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8589,
+          "single_leaf_door": 0.8641,
+          "double_leaf_door": 0.8099,
+          "elevator": 0.9772,
+          "stairs": 0.6358,
+          "sink": 0.9326,
+          "urinal": 0.4129,
+          "squat_toilet": 0.8133,
+          "other_plumbing_fixture": 0.5312,
+          "table": 0.5472,
+          "sofa": 0.5941,
+          "opening": 0.7062,
+          "glass": 0.5984,
+          "wall": 0.5511,
+          "concrete_column": 1.0
+        }
+      }
+    },
+    "005": {
+      "baseline": {
+        "sha256": "762e67744c1bc8c2911715174fe5f279b52e1906149131276999c7cdc6d5e03c",
+        "updates": {},
+        "total": 80.51,
+        "prim": 79.03,
+        "sem": 64.25,
+        "rend": 99.89,
+        "text": 96.4,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.7537,
+          "single_leaf_door": 0.7451,
+          "double_leaf_door": 0.8128,
+          "elevator": 0.7889,
+          "stairs": 0.6049,
+          "sink": 0.7358,
+          "urinal": 0.6924,
+          "toilet": 0.7424,
+          "bathtub": 0.572,
+          "squat_toilet": 0.8788,
+          "other_plumbing_fixture": 0.4447,
+          "table": 0.7194,
+          "chair": 0.6238,
+          "bed": 0.4331,
+          "opening": 0.0,
+          "glass": 0.7442,
+          "wall": 0.5347,
+          "concrete_column": 0.7382
+        }
+      },
+      "suppress": {
+        "sha256": "c6bdbea15975f3c9e238dd867acef0564be8d4d06e4d2ce19f09e157de379945",
+        "updates": {
+          "annotation": 4
+        },
+        "total": 80.57,
+        "prim": 79.03,
+        "sem": 64.48,
+        "rend": 99.89,
+        "text": 96.4,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.7537,
+          "single_leaf_door": 0.7451,
+          "double_leaf_door": 0.8128,
+          "elevator": 0.8303,
+          "stairs": 0.6049,
+          "sink": 0.7358,
+          "urinal": 0.6924,
+          "toilet": 0.7424,
+          "bathtub": 0.572,
+          "squat_toilet": 0.8788,
+          "other_plumbing_fixture": 0.4447,
+          "table": 0.7194,
+          "chair": 0.6238,
+          "bed": 0.4331,
+          "opening": 0.0,
+          "glass": 0.7442,
+          "wall": 0.5347,
+          "concrete_column": 0.7382
+        }
+      },
+      "walls": {
+        "sha256": "56975f7ee07cd460aee0460cd635977905220312c1a9ce316a2ef006ed297d42",
+        "updates": {
+          "wall": 4
+        },
+        "total": 80.57,
+        "prim": 79.03,
+        "sem": 64.47,
+        "rend": 99.89,
+        "text": 96.4,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.7537,
+          "single_leaf_door": 0.7451,
+          "double_leaf_door": 0.8128,
+          "elevator": 0.8303,
+          "stairs": 0.6049,
+          "sink": 0.7358,
+          "urinal": 0.6924,
+          "toilet": 0.7424,
+          "bathtub": 0.572,
+          "squat_toilet": 0.8788,
+          "other_plumbing_fixture": 0.4447,
+          "table": 0.7194,
+          "chair": 0.6238,
+          "bed": 0.4331,
+          "opening": 0.0,
+          "glass": 0.7442,
+          "wall": 0.5332,
+          "concrete_column": 0.7382
+        }
+      },
+      "rules": {
+        "sha256": "e3df4bc6bd9d826b8e0d5ed22c01942fc10e93b7a029c4b110468a6f9cbdb60f",
+        "updates": {
+          "concrete_column": 4
+        },
+        "total": 80.59,
+        "prim": 79.03,
+        "sem": 64.54,
+        "rend": 99.89,
+        "text": 96.4,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.7537,
+          "single_leaf_door": 0.7451,
+          "double_leaf_door": 0.8128,
+          "elevator": 0.8303,
+          "stairs": 0.6049,
+          "sink": 0.7358,
+          "urinal": 0.6924,
+          "toilet": 0.7424,
+          "bathtub": 0.572,
+          "squat_toilet": 0.8788,
+          "other_plumbing_fixture": 0.4447,
+          "table": 0.7194,
+          "chair": 0.6238,
+          "bed": 0.4331,
+          "opening": 0.0,
+          "glass": 0.7442,
+          "wall": 0.5347,
+          "concrete_column": 0.7483
+        }
+      },
+      "model": {
+        "sha256": "56975f7ee07cd460aee0460cd635977905220312c1a9ce316a2ef006ed297d42",
+        "updates": {
+          "wall": 4
+        },
+        "total": 80.57,
+        "prim": 79.03,
+        "sem": 64.47,
+        "rend": 99.89,
+        "text": 96.4,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.7537,
+          "single_leaf_door": 0.7451,
+          "double_leaf_door": 0.8128,
+          "elevator": 0.8303,
+          "stairs": 0.6049,
+          "sink": 0.7358,
+          "urinal": 0.6924,
+          "toilet": 0.7424,
+          "bathtub": 0.572,
+          "squat_toilet": 0.8788,
+          "other_plumbing_fixture": 0.4447,
+          "table": 0.7194,
+          "chair": 0.6238,
+          "bed": 0.4331,
+          "opening": 0.0,
+          "glass": 0.7442,
+          "wall": 0.5332,
+          "concrete_column": 0.7382
+        }
+      },
+      "full_baseline": {
+        "sha256": "aea08efc86d49d8301caa838674db0286a5995e9eccd95bced7dcf9ee37bc611",
+        "updates": {},
+        "total": 81.44,
+        "prim": 78.68,
+        "sem": 67.6,
+        "rend": 99.89,
+        "text": 97.05,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.7537,
+          "single_leaf_door": 0.7451,
+          "double_leaf_door": 0.8128,
+          "elevator": 0.7889,
+          "stairs": 0.6125,
+          "sink": 0.715,
+          "urinal": 0.6705,
+          "toilet": 0.6926,
+          "bathtub": 0.5738,
+          "squat_toilet": 0.8788,
+          "other_plumbing_fixture": 0.6392,
+          "table": 0.7266,
+          "chair": 0.396,
+          "bed": 0.5124,
+          "opening": 0.638,
+          "glass": 0.7442,
+          "wall": 0.5303,
+          "concrete_column": 0.7381
+        }
+      },
+      "full_suppress": {
+        "sha256": "0bb3caded54cb86678a819c3312be98aa59ef646f54c4fed877f6d6ce337a0be",
+        "updates": {
+          "annotation": 4
+        },
+        "total": 81.51,
+        "prim": 78.68,
+        "sem": 67.83,
+        "rend": 99.89,
+        "text": 97.05,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.7537,
+          "single_leaf_door": 0.7451,
+          "double_leaf_door": 0.8128,
+          "elevator": 0.8303,
+          "stairs": 0.6125,
+          "sink": 0.715,
+          "urinal": 0.6705,
+          "toilet": 0.6926,
+          "bathtub": 0.5738,
+          "squat_toilet": 0.8788,
+          "other_plumbing_fixture": 0.6392,
+          "table": 0.7266,
+          "chair": 0.396,
+          "bed": 0.5124,
+          "opening": 0.638,
+          "glass": 0.7442,
+          "wall": 0.5303,
+          "concrete_column": 0.7381
+        }
+      },
+      "full_walls": {
+        "sha256": "b876443a7a476421f4de468d248daaeb06b246d79ac9862da9ada66790cce83a",
+        "updates": {
+          "wall": 4
+        },
+        "total": 81.5,
+        "prim": 78.68,
+        "sem": 67.82,
+        "rend": 99.89,
+        "text": 97.05,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.7537,
+          "single_leaf_door": 0.7451,
+          "double_leaf_door": 0.8128,
+          "elevator": 0.8303,
+          "stairs": 0.6125,
+          "sink": 0.715,
+          "urinal": 0.6705,
+          "toilet": 0.6926,
+          "bathtub": 0.5738,
+          "squat_toilet": 0.8788,
+          "other_plumbing_fixture": 0.6392,
+          "table": 0.7266,
+          "chair": 0.396,
+          "bed": 0.5124,
+          "opening": 0.638,
+          "glass": 0.7442,
+          "wall": 0.5287,
+          "concrete_column": 0.7381
+        }
+      },
+      "full_rules": {
+        "sha256": "2795bbb9521c4495f88f04f2ce3517ba8cc67e08270bd695c1beb2a6b50ffafe",
+        "updates": {
+          "concrete_column": 4
+        },
+        "total": 81.52,
+        "prim": 78.68,
+        "sem": 67.89,
+        "rend": 99.89,
+        "text": 97.05,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.7537,
+          "single_leaf_door": 0.7451,
+          "double_leaf_door": 0.8128,
+          "elevator": 0.8303,
+          "stairs": 0.6125,
+          "sink": 0.715,
+          "urinal": 0.6705,
+          "toilet": 0.6926,
+          "bathtub": 0.5738,
+          "squat_toilet": 0.8788,
+          "other_plumbing_fixture": 0.6392,
+          "table": 0.7266,
+          "chair": 0.396,
+          "bed": 0.5124,
+          "opening": 0.638,
+          "glass": 0.7442,
+          "wall": 0.5303,
+          "concrete_column": 0.7482
+        }
+      },
+      "full_model": {
+        "sha256": "b876443a7a476421f4de468d248daaeb06b246d79ac9862da9ada66790cce83a",
+        "updates": {
+          "wall": 4
+        },
+        "total": 81.5,
+        "prim": 78.68,
+        "sem": 67.82,
+        "rend": 99.89,
+        "text": 97.05,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.7537,
+          "single_leaf_door": 0.7451,
+          "double_leaf_door": 0.8128,
+          "elevator": 0.8303,
+          "stairs": 0.6125,
+          "sink": 0.715,
+          "urinal": 0.6705,
+          "toilet": 0.6926,
+          "bathtub": 0.5738,
+          "squat_toilet": 0.8788,
+          "other_plumbing_fixture": 0.6392,
+          "table": 0.7266,
+          "chair": 0.396,
+          "bed": 0.5124,
+          "opening": 0.638,
+          "glass": 0.7442,
+          "wall": 0.5287,
+          "concrete_column": 0.7381
+        }
+      }
+    },
+    "006": {
+      "baseline": {
+        "sha256": "6e91da6fa2879ecc81626cd698638c08ca066bd92752ed19a99c2e4eb642d210",
+        "updates": {},
+        "total": 87.47,
+        "prim": 90.04,
+        "sem": 71.61,
+        "rend": 99.99,
+        "text": 99.7,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "stairs": 0.902,
+          "drain": 0.7778,
+          "glass": 0.6765,
+          "wall": 0.3547,
+          "concrete_column": 0.7001,
+          "concrete_beam": 0.8858
+        }
+      },
+      "suppress": {
+        "sha256": "6e91da6fa2879ecc81626cd698638c08ca066bd92752ed19a99c2e4eb642d210",
+        "updates": {},
+        "total": 87.47,
+        "prim": 90.04,
+        "sem": 71.61,
+        "rend": 99.99,
+        "text": 99.7,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "stairs": 0.902,
+          "drain": 0.7778,
+          "glass": 0.6765,
+          "wall": 0.3547,
+          "concrete_column": 0.7001,
+          "concrete_beam": 0.8858
+        }
+      },
+      "walls": {
+        "sha256": "6e91da6fa2879ecc81626cd698638c08ca066bd92752ed19a99c2e4eb642d210",
+        "updates": {},
+        "total": 87.47,
+        "prim": 90.04,
+        "sem": 71.61,
+        "rend": 99.99,
+        "text": 99.7,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "stairs": 0.902,
+          "drain": 0.7778,
+          "glass": 0.6765,
+          "wall": 0.3547,
+          "concrete_column": 0.7001,
+          "concrete_beam": 0.8858
+        }
+      },
+      "rules": {
+        "sha256": "6e91da6fa2879ecc81626cd698638c08ca066bd92752ed19a99c2e4eb642d210",
+        "updates": {},
+        "total": 87.47,
+        "prim": 90.04,
+        "sem": 71.61,
+        "rend": 99.99,
+        "text": 99.7,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "stairs": 0.902,
+          "drain": 0.7778,
+          "glass": 0.6765,
+          "wall": 0.3547,
+          "concrete_column": 0.7001,
+          "concrete_beam": 0.8858
+        }
+      },
+      "model": {
+        "sha256": "6e91da6fa2879ecc81626cd698638c08ca066bd92752ed19a99c2e4eb642d210",
+        "updates": {},
+        "total": 87.47,
+        "prim": 90.04,
+        "sem": 71.61,
+        "rend": 99.99,
+        "text": 99.7,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "stairs": 0.902,
+          "drain": 0.7778,
+          "glass": 0.6765,
+          "wall": 0.3547,
+          "concrete_column": 0.7001,
+          "concrete_beam": 0.8858
+        }
+      },
+      "full_baseline": {
+        "sha256": "2807d084520c966757e5bd8b45dea7058fb9eafc4ea4d83ad764d9627b4c6ba9",
+        "updates": {},
+        "total": 88.35,
+        "prim": 90.04,
+        "sem": 74.53,
+        "rend": 99.99,
+        "text": 99.7,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "stairs": 0.902,
+          "drain": 0.7778,
+          "glass": 0.6765,
+          "wall": 0.4233,
+          "concrete_column": 0.8068,
+          "concrete_beam": 0.8858
+        }
+      },
+      "full_suppress": {
+        "sha256": "2807d084520c966757e5bd8b45dea7058fb9eafc4ea4d83ad764d9627b4c6ba9",
+        "updates": {},
+        "total": 88.35,
+        "prim": 90.04,
+        "sem": 74.53,
+        "rend": 99.99,
+        "text": 99.7,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "stairs": 0.902,
+          "drain": 0.7778,
+          "glass": 0.6765,
+          "wall": 0.4233,
+          "concrete_column": 0.8068,
+          "concrete_beam": 0.8858
+        }
+      },
+      "full_walls": {
+        "sha256": "2807d084520c966757e5bd8b45dea7058fb9eafc4ea4d83ad764d9627b4c6ba9",
+        "updates": {},
+        "total": 88.35,
+        "prim": 90.04,
+        "sem": 74.53,
+        "rend": 99.99,
+        "text": 99.7,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "stairs": 0.902,
+          "drain": 0.7778,
+          "glass": 0.6765,
+          "wall": 0.4233,
+          "concrete_column": 0.8068,
+          "concrete_beam": 0.8858
+        }
+      },
+      "full_rules": {
+        "sha256": "2807d084520c966757e5bd8b45dea7058fb9eafc4ea4d83ad764d9627b4c6ba9",
+        "updates": {},
+        "total": 88.35,
+        "prim": 90.04,
+        "sem": 74.53,
+        "rend": 99.99,
+        "text": 99.7,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "stairs": 0.902,
+          "drain": 0.7778,
+          "glass": 0.6765,
+          "wall": 0.4233,
+          "concrete_column": 0.8068,
+          "concrete_beam": 0.8858
+        }
+      },
+      "full_model": {
+        "sha256": "2807d084520c966757e5bd8b45dea7058fb9eafc4ea4d83ad764d9627b4c6ba9",
+        "updates": {},
+        "total": 88.35,
+        "prim": 90.04,
+        "sem": 74.53,
+        "rend": 99.99,
+        "text": 99.7,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "stairs": 0.902,
+          "drain": 0.7778,
+          "glass": 0.6765,
+          "wall": 0.4233,
+          "concrete_column": 0.8068,
+          "concrete_beam": 0.8858
+        }
+      }
+    },
+    "007": {
+      "baseline": {
+        "sha256": "15f10e4a241685318ddba035707cf395825a287917b865cfc9dc35f9ac417523",
+        "updates": {},
+        "total": 93.27,
+        "prim": 93.82,
+        "sem": 85.94,
+        "rend": 99.97,
+        "text": 99.66,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8943,
+          "wall": 0.712,
+          "concrete_column": 0.8874,
+          "foundation": 0.944
+        }
+      },
+      "suppress": {
+        "sha256": "15f10e4a241685318ddba035707cf395825a287917b865cfc9dc35f9ac417523",
+        "updates": {},
+        "total": 93.27,
+        "prim": 93.82,
+        "sem": 85.94,
+        "rend": 99.97,
+        "text": 99.66,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8943,
+          "wall": 0.712,
+          "concrete_column": 0.8874,
+          "foundation": 0.944
+        }
+      },
+      "walls": {
+        "sha256": "15f10e4a241685318ddba035707cf395825a287917b865cfc9dc35f9ac417523",
+        "updates": {},
+        "total": 93.27,
+        "prim": 93.82,
+        "sem": 85.94,
+        "rend": 99.97,
+        "text": 99.66,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8943,
+          "wall": 0.712,
+          "concrete_column": 0.8874,
+          "foundation": 0.944
+        }
+      },
+      "rules": {
+        "sha256": "15f10e4a241685318ddba035707cf395825a287917b865cfc9dc35f9ac417523",
+        "updates": {},
+        "total": 93.27,
+        "prim": 93.82,
+        "sem": 85.94,
+        "rend": 99.97,
+        "text": 99.66,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8943,
+          "wall": 0.712,
+          "concrete_column": 0.8874,
+          "foundation": 0.944
+        }
+      },
+      "model": {
+        "sha256": "15f10e4a241685318ddba035707cf395825a287917b865cfc9dc35f9ac417523",
+        "updates": {},
+        "total": 93.27,
+        "prim": 93.82,
+        "sem": 85.94,
+        "rend": 99.97,
+        "text": 99.66,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8943,
+          "wall": 0.712,
+          "concrete_column": 0.8874,
+          "foundation": 0.944
+        }
+      },
+      "full_baseline": {
+        "sha256": "c3d496c6083256157904b64e9c94dd48cf1bb36a5e5cbc942223bc6dee11c141",
+        "updates": {},
+        "total": 93.28,
+        "prim": 93.82,
+        "sem": 85.94,
+        "rend": 99.97,
+        "text": 99.74,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8943,
+          "wall": 0.712,
+          "concrete_column": 0.8874,
+          "foundation": 0.944
+        }
+      },
+      "full_suppress": {
+        "sha256": "c3d496c6083256157904b64e9c94dd48cf1bb36a5e5cbc942223bc6dee11c141",
+        "updates": {},
+        "total": 93.28,
+        "prim": 93.82,
+        "sem": 85.94,
+        "rend": 99.97,
+        "text": 99.74,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8943,
+          "wall": 0.712,
+          "concrete_column": 0.8874,
+          "foundation": 0.944
+        }
+      },
+      "full_walls": {
+        "sha256": "c3d496c6083256157904b64e9c94dd48cf1bb36a5e5cbc942223bc6dee11c141",
+        "updates": {},
+        "total": 93.28,
+        "prim": 93.82,
+        "sem": 85.94,
+        "rend": 99.97,
+        "text": 99.74,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8943,
+          "wall": 0.712,
+          "concrete_column": 0.8874,
+          "foundation": 0.944
+        }
+      },
+      "full_rules": {
+        "sha256": "c3d496c6083256157904b64e9c94dd48cf1bb36a5e5cbc942223bc6dee11c141",
+        "updates": {},
+        "total": 93.28,
+        "prim": 93.82,
+        "sem": 85.94,
+        "rend": 99.97,
+        "text": 99.74,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8943,
+          "wall": 0.712,
+          "concrete_column": 0.8874,
+          "foundation": 0.944
+        }
+      },
+      "full_model": {
+        "sha256": "c3d496c6083256157904b64e9c94dd48cf1bb36a5e5cbc942223bc6dee11c141",
+        "updates": {},
+        "total": 93.28,
+        "prim": 93.82,
+        "sem": 85.94,
+        "rend": 99.97,
+        "text": 99.74,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.8943,
+          "wall": 0.712,
+          "concrete_column": 0.8874,
+          "foundation": 0.944
+        }
+      }
+    },
+    "008": {
+      "baseline": {
+        "sha256": "6d3f46d3263843c7486735b91c93f8b80285347daf071415351dd689b6e748ee",
+        "updates": {},
+        "total": 94.54,
+        "prim": 93.38,
+        "sem": 91.8,
+        "rend": 99.73,
+        "text": 97.09,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "concrete_column": 0.9142,
+          "concrete_beam": 0.919,
+          "rebar": 0.9207
+        }
+      },
+      "suppress": {
+        "sha256": "6d3f46d3263843c7486735b91c93f8b80285347daf071415351dd689b6e748ee",
+        "updates": {},
+        "total": 94.54,
+        "prim": 93.38,
+        "sem": 91.8,
+        "rend": 99.73,
+        "text": 97.09,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "concrete_column": 0.9142,
+          "concrete_beam": 0.919,
+          "rebar": 0.9207
+        }
+      },
+      "walls": {
+        "sha256": "6d3f46d3263843c7486735b91c93f8b80285347daf071415351dd689b6e748ee",
+        "updates": {},
+        "total": 94.54,
+        "prim": 93.38,
+        "sem": 91.8,
+        "rend": 99.73,
+        "text": 97.09,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "concrete_column": 0.9142,
+          "concrete_beam": 0.919,
+          "rebar": 0.9207
+        }
+      },
+      "rules": {
+        "sha256": "6d3f46d3263843c7486735b91c93f8b80285347daf071415351dd689b6e748ee",
+        "updates": {},
+        "total": 94.54,
+        "prim": 93.38,
+        "sem": 91.8,
+        "rend": 99.73,
+        "text": 97.09,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "concrete_column": 0.9142,
+          "concrete_beam": 0.919,
+          "rebar": 0.9207
+        }
+      },
+      "model": {
+        "sha256": "6d3f46d3263843c7486735b91c93f8b80285347daf071415351dd689b6e748ee",
+        "updates": {},
+        "total": 94.54,
+        "prim": 93.38,
+        "sem": 91.8,
+        "rend": 99.73,
+        "text": 97.09,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "concrete_column": 0.9142,
+          "concrete_beam": 0.919,
+          "rebar": 0.9207
+        }
+      },
+      "full_baseline": {
+        "sha256": "6d3f46d3263843c7486735b91c93f8b80285347daf071415351dd689b6e748ee",
+        "updates": {},
+        "total": 94.54,
+        "prim": 93.38,
+        "sem": 91.8,
+        "rend": 99.73,
+        "text": 97.09,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "concrete_column": 0.9142,
+          "concrete_beam": 0.919,
+          "rebar": 0.9207
+        }
+      },
+      "full_suppress": {
+        "sha256": "6d3f46d3263843c7486735b91c93f8b80285347daf071415351dd689b6e748ee",
+        "updates": {},
+        "total": 94.54,
+        "prim": 93.38,
+        "sem": 91.8,
+        "rend": 99.73,
+        "text": 97.09,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "concrete_column": 0.9142,
+          "concrete_beam": 0.919,
+          "rebar": 0.9207
+        }
+      },
+      "full_walls": {
+        "sha256": "6d3f46d3263843c7486735b91c93f8b80285347daf071415351dd689b6e748ee",
+        "updates": {},
+        "total": 94.54,
+        "prim": 93.38,
+        "sem": 91.8,
+        "rend": 99.73,
+        "text": 97.09,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "concrete_column": 0.9142,
+          "concrete_beam": 0.919,
+          "rebar": 0.9207
+        }
+      },
+      "full_rules": {
+        "sha256": "6d3f46d3263843c7486735b91c93f8b80285347daf071415351dd689b6e748ee",
+        "updates": {},
+        "total": 94.54,
+        "prim": 93.38,
+        "sem": 91.8,
+        "rend": 99.73,
+        "text": 97.09,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "concrete_column": 0.9142,
+          "concrete_beam": 0.919,
+          "rebar": 0.9207
+        }
+      },
+      "full_model": {
+        "sha256": "6d3f46d3263843c7486735b91c93f8b80285347daf071415351dd689b6e748ee",
+        "updates": {},
+        "total": 94.54,
+        "prim": 93.38,
+        "sem": 91.8,
+        "rend": 99.73,
+        "text": 97.09,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "concrete_column": 0.9142,
+          "concrete_beam": 0.919,
+          "rebar": 0.9207
+        }
+      }
+    },
+    "009": {
+      "baseline": {
+        "sha256": "7e1dd23300638bf5deb5a1c4b8ca936d3bcd3839a6fd7c14cb207707bf75a8a8",
+        "updates": {},
+        "total": 80.57,
+        "prim": 77.83,
+        "sem": 66.85,
+        "rend": 99.77,
+        "text": 94.25,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.97,
+          "opening": 0.4145,
+          "wall": 0.5259,
+          "concrete_column": 0.6975,
+          "steel_column": 0.6453,
+          "concrete_beam": 0.7186,
+          "steel_beam": 0.6106,
+          "rebar": 0.7655
+        }
+      },
+      "suppress": {
+        "sha256": "7e1dd23300638bf5deb5a1c4b8ca936d3bcd3839a6fd7c14cb207707bf75a8a8",
+        "updates": {},
+        "total": 80.57,
+        "prim": 77.83,
+        "sem": 66.85,
+        "rend": 99.77,
+        "text": 94.25,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.97,
+          "opening": 0.4145,
+          "wall": 0.5259,
+          "concrete_column": 0.6975,
+          "steel_column": 0.6453,
+          "concrete_beam": 0.7186,
+          "steel_beam": 0.6106,
+          "rebar": 0.7655
+        }
+      },
+      "walls": {
+        "sha256": "7e1dd23300638bf5deb5a1c4b8ca936d3bcd3839a6fd7c14cb207707bf75a8a8",
+        "updates": {},
+        "total": 80.57,
+        "prim": 77.83,
+        "sem": 66.85,
+        "rend": 99.77,
+        "text": 94.25,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.97,
+          "opening": 0.4145,
+          "wall": 0.5259,
+          "concrete_column": 0.6975,
+          "steel_column": 0.6453,
+          "concrete_beam": 0.7186,
+          "steel_beam": 0.6106,
+          "rebar": 0.7655
+        }
+      },
+      "rules": {
+        "sha256": "7e1dd23300638bf5deb5a1c4b8ca936d3bcd3839a6fd7c14cb207707bf75a8a8",
+        "updates": {},
+        "total": 80.57,
+        "prim": 77.83,
+        "sem": 66.85,
+        "rend": 99.77,
+        "text": 94.25,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.97,
+          "opening": 0.4145,
+          "wall": 0.5259,
+          "concrete_column": 0.6975,
+          "steel_column": 0.6453,
+          "concrete_beam": 0.7186,
+          "steel_beam": 0.6106,
+          "rebar": 0.7655
+        }
+      },
+      "model": {
+        "sha256": "7e1dd23300638bf5deb5a1c4b8ca936d3bcd3839a6fd7c14cb207707bf75a8a8",
+        "updates": {},
+        "total": 80.57,
+        "prim": 77.83,
+        "sem": 66.85,
+        "rend": 99.77,
+        "text": 94.25,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.97,
+          "opening": 0.4145,
+          "wall": 0.5259,
+          "concrete_column": 0.6975,
+          "steel_column": 0.6453,
+          "concrete_beam": 0.7186,
+          "steel_beam": 0.6106,
+          "rebar": 0.7655
+        }
+      },
+      "full_baseline": {
+        "sha256": "7630e5a4014dbf261cd5da72e0440456ea62acebac7b4e336f5ee7667c2ede37",
+        "updates": {},
+        "total": 80.57,
+        "prim": 77.83,
+        "sem": 66.85,
+        "rend": 99.77,
+        "text": 94.33,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.97,
+          "opening": 0.4145,
+          "wall": 0.5259,
+          "concrete_column": 0.6975,
+          "steel_column": 0.6453,
+          "concrete_beam": 0.7186,
+          "steel_beam": 0.6106,
+          "rebar": 0.7655
+        }
+      },
+      "full_suppress": {
+        "sha256": "7630e5a4014dbf261cd5da72e0440456ea62acebac7b4e336f5ee7667c2ede37",
+        "updates": {},
+        "total": 80.57,
+        "prim": 77.83,
+        "sem": 66.85,
+        "rend": 99.77,
+        "text": 94.33,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.97,
+          "opening": 0.4145,
+          "wall": 0.5259,
+          "concrete_column": 0.6975,
+          "steel_column": 0.6453,
+          "concrete_beam": 0.7186,
+          "steel_beam": 0.6106,
+          "rebar": 0.7655
+        }
+      },
+      "full_walls": {
+        "sha256": "7630e5a4014dbf261cd5da72e0440456ea62acebac7b4e336f5ee7667c2ede37",
+        "updates": {},
+        "total": 80.57,
+        "prim": 77.83,
+        "sem": 66.85,
+        "rend": 99.77,
+        "text": 94.33,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.97,
+          "opening": 0.4145,
+          "wall": 0.5259,
+          "concrete_column": 0.6975,
+          "steel_column": 0.6453,
+          "concrete_beam": 0.7186,
+          "steel_beam": 0.6106,
+          "rebar": 0.7655
+        }
+      },
+      "full_rules": {
+        "sha256": "7630e5a4014dbf261cd5da72e0440456ea62acebac7b4e336f5ee7667c2ede37",
+        "updates": {},
+        "total": 80.57,
+        "prim": 77.83,
+        "sem": 66.85,
+        "rend": 99.77,
+        "text": 94.33,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.97,
+          "opening": 0.4145,
+          "wall": 0.5259,
+          "concrete_column": 0.6975,
+          "steel_column": 0.6453,
+          "concrete_beam": 0.7186,
+          "steel_beam": 0.6106,
+          "rebar": 0.7655
+        }
+      },
+      "full_model": {
+        "sha256": "7630e5a4014dbf261cd5da72e0440456ea62acebac7b4e336f5ee7667c2ede37",
+        "updates": {},
+        "total": 80.57,
+        "prim": 77.83,
+        "sem": 66.85,
+        "rend": 99.77,
+        "text": 94.33,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.97,
+          "opening": 0.4145,
+          "wall": 0.5259,
+          "concrete_column": 0.6975,
+          "steel_column": 0.6453,
+          "concrete_beam": 0.7186,
+          "steel_beam": 0.6106,
+          "rebar": 0.7655
+        }
+      }
+    },
+    "010": {
+      "baseline": {
+        "sha256": "3e294675c00db48f5e974ef8cb244584a92ac42c3791677d08c02e84546e6c0f",
+        "updates": {},
+        "total": 79.91,
+        "prim": 75.76,
+        "sem": 68.24,
+        "rend": 99.8,
+        "text": 91.72,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9466,
+          "opening": 0.5232,
+          "concrete_column": 0.7131,
+          "concrete_beam": 0.6391,
+          "steel_beam": 0.6044,
+          "rebar": 0.6682
+        }
+      },
+      "suppress": {
+        "sha256": "3e294675c00db48f5e974ef8cb244584a92ac42c3791677d08c02e84546e6c0f",
+        "updates": {},
+        "total": 79.91,
+        "prim": 75.76,
+        "sem": 68.24,
+        "rend": 99.8,
+        "text": 91.72,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9466,
+          "opening": 0.5232,
+          "concrete_column": 0.7131,
+          "concrete_beam": 0.6391,
+          "steel_beam": 0.6044,
+          "rebar": 0.6682
+        }
+      },
+      "walls": {
+        "sha256": "3e294675c00db48f5e974ef8cb244584a92ac42c3791677d08c02e84546e6c0f",
+        "updates": {},
+        "total": 79.91,
+        "prim": 75.76,
+        "sem": 68.24,
+        "rend": 99.8,
+        "text": 91.72,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9466,
+          "opening": 0.5232,
+          "concrete_column": 0.7131,
+          "concrete_beam": 0.6391,
+          "steel_beam": 0.6044,
+          "rebar": 0.6682
+        }
+      },
+      "rules": {
+        "sha256": "3e294675c00db48f5e974ef8cb244584a92ac42c3791677d08c02e84546e6c0f",
+        "updates": {},
+        "total": 79.91,
+        "prim": 75.76,
+        "sem": 68.24,
+        "rend": 99.8,
+        "text": 91.72,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9466,
+          "opening": 0.5232,
+          "concrete_column": 0.7131,
+          "concrete_beam": 0.6391,
+          "steel_beam": 0.6044,
+          "rebar": 0.6682
+        }
+      },
+      "model": {
+        "sha256": "3e294675c00db48f5e974ef8cb244584a92ac42c3791677d08c02e84546e6c0f",
+        "updates": {},
+        "total": 79.91,
+        "prim": 75.76,
+        "sem": 68.24,
+        "rend": 99.8,
+        "text": 91.72,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9466,
+          "opening": 0.5232,
+          "concrete_column": 0.7131,
+          "concrete_beam": 0.6391,
+          "steel_beam": 0.6044,
+          "rebar": 0.6682
+        }
+      },
+      "full_baseline": {
+        "sha256": "e00a11354182668d80f6ee8fdb467aa013db64786282059232d0c4e302755d80",
+        "updates": {},
+        "total": 80.63,
+        "prim": 75.76,
+        "sem": 70.65,
+        "rend": 99.8,
+        "text": 91.7,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9466,
+          "opening": 0.5232,
+          "concrete_column": 0.7131,
+          "concrete_beam": 0.6404,
+          "steel_beam": 0.7475,
+          "rebar": 0.6682
+        }
+      },
+      "full_suppress": {
+        "sha256": "e00a11354182668d80f6ee8fdb467aa013db64786282059232d0c4e302755d80",
+        "updates": {},
+        "total": 80.63,
+        "prim": 75.76,
+        "sem": 70.65,
+        "rend": 99.8,
+        "text": 91.7,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9466,
+          "opening": 0.5232,
+          "concrete_column": 0.7131,
+          "concrete_beam": 0.6404,
+          "steel_beam": 0.7475,
+          "rebar": 0.6682
+        }
+      },
+      "full_walls": {
+        "sha256": "e00a11354182668d80f6ee8fdb467aa013db64786282059232d0c4e302755d80",
+        "updates": {},
+        "total": 80.63,
+        "prim": 75.76,
+        "sem": 70.65,
+        "rend": 99.8,
+        "text": 91.7,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9466,
+          "opening": 0.5232,
+          "concrete_column": 0.7131,
+          "concrete_beam": 0.6404,
+          "steel_beam": 0.7475,
+          "rebar": 0.6682
+        }
+      },
+      "full_rules": {
+        "sha256": "e00a11354182668d80f6ee8fdb467aa013db64786282059232d0c4e302755d80",
+        "updates": {},
+        "total": 80.63,
+        "prim": 75.76,
+        "sem": 70.65,
+        "rend": 99.8,
+        "text": 91.7,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9466,
+          "opening": 0.5232,
+          "concrete_column": 0.7131,
+          "concrete_beam": 0.6404,
+          "steel_beam": 0.7475,
+          "rebar": 0.6682
+        }
+      },
+      "full_model": {
+        "sha256": "e00a11354182668d80f6ee8fdb467aa013db64786282059232d0c4e302755d80",
+        "updates": {},
+        "total": 80.63,
+        "prim": 75.76,
+        "sem": 70.65,
+        "rend": 99.8,
+        "text": 91.7,
+        "strict_valid": 1,
+        "format_warnings_count": 0,
+        "fp": [],
+        "classes": {
+          "grid": 0.9466,
+          "opening": 0.5232,
+          "concrete_column": 0.7131,
+          "concrete_beam": 0.6404,
+          "steel_beam": 0.7475,
+          "rebar": 0.6682
+        }
+      }
+    }
+  },
+  "summary": {
+    "baseline": {
+      "total": 86.452,
+      "prim": 84.824,
+      "sem": 76.273,
+      "rend": 99.868,
+      "text": 96.648,
+      "minimum": 79.91,
+      "changed": 0,
+      "valid": 10,
+      "fp": 0
+    },
+    "suppress": {
+      "total": 86.502,
+      "prim": 84.824,
+      "sem": 76.444,
+      "rend": 99.868,
+      "text": 96.648,
+      "minimum": 79.91,
+      "changed": 2,
+      "valid": 10,
+      "fp": 0
+    },
+    "walls": {
+      "total": 86.511,
+      "prim": 84.824,
+      "sem": 76.472,
+      "rend": 99.868,
+      "text": 96.648,
+      "minimum": 79.91,
+      "changed": 2,
+      "valid": 10,
+      "fp": 0
+    },
+    "rules": {
+      "total": 86.517,
+      "prim": 84.824,
+      "sem": 76.492,
+      "rend": 99.868,
+      "text": 96.648,
+      "minimum": 79.91,
+      "changed": 2,
+      "valid": 10,
+      "fp": 0
+    },
+    "model": {
+      "total": 86.483,
+      "prim": 84.824,
+      "sem": 76.378,
+      "rend": 99.868,
+      "text": 96.648,
+      "minimum": 79.91,
+      "changed": 2,
+      "valid": 10,
+      "fp": 0
+    },
+    "full_baseline": {
+      "total": 86.67999999999999,
+      "prim": 84.791,
+      "sem": 77.037,
+      "rend": 99.868,
+      "text": 96.786,
+      "minimum": 80.57,
+      "changed": 0,
+      "valid": 10,
+      "fp": 0
+    },
+    "full_suppress": {
+      "total": 86.732,
+      "prim": 84.791,
+      "sem": 77.208,
+      "rend": 99.868,
+      "text": 96.786,
+      "minimum": 80.57,
+      "changed": 2,
+      "valid": 10,
+      "fp": 0
+    },
+    "full_walls": {
+      "total": 86.739,
+      "prim": 84.791,
+      "sem": 77.236,
+      "rend": 99.868,
+      "text": 96.786,
+      "minimum": 80.57,
+      "changed": 2,
+      "valid": 10,
+      "fp": 0
+    },
+    "full_rules": {
+      "total": 86.745,
+      "prim": 84.791,
+      "sem": 77.256,
+      "rend": 99.868,
+      "text": 96.786,
+      "minimum": 80.57,
+      "changed": 2,
+      "valid": 10,
+      "fp": 0
+    },
+    "full_model": {
+      "total": 86.711,
+      "prim": 84.791,
+      "sem": 77.142,
+      "rend": 99.868,
+      "text": 96.786,
+      "minimum": 80.57,
+      "changed": 2,
+      "valid": 10,
+      "fp": 0
+    }
+  }
+}
